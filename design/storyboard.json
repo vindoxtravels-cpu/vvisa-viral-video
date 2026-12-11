@@ -1,0 +1,2757 @@
+[
+  {
+    "id": 1,
+    "start": 0,
+    "end": 3,
+    "act": "1 Hook",
+    "narration": "You get 18 months. You graduate, and then you have to search",
+    "headline": "18 months. Then what?",
+    "layout": "centre-hero",
+    "graphic": {
+      "left": "Small label MONTHS (Mist, 34 px) fades in beside the number",
+      "centre": "Giant counter 0 to 18 (Snow, 220 px) inside a dashed ring that draws clockwise",
+      "right": "Graduation-cap line icon (Amber) tilts in from the right edge"
+    },
+    "motion_in": "Ring draws from 12 o'clock in 12 frames; counter starts at 0 and runs to 18 (Out)",
+    "hold": "Counter reaches 18 at 1.2 s and the ring keeps rotating slowly; cap bobs 6 px",
+    "out": "Everything scales to 160 % and fades (zoom through)",
+    "transition_to_next": {
+      "id": 5,
+      "name": "Zoom through"
+    },
+    "sfx": "Low sub-hit on 18; clock tick each second",
+    "music_intensity": 3,
+    "counters": [
+      {
+        "from": 0,
+        "to": 18,
+        "unit": "months"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "start": 3,
+    "end": 6,
+    "act": "1 Hook",
+    "narration": "for a job for those 18 months. If you get a job, that's good.",
+    "headline": "Graduate. Then job-hunt.",
+    "layout": "timeline-horizontal",
+    "graphic": {
+      "left": "Cap icon with label GRADUATE (Snow)",
+      "centre": "Horizontal timeline line draws left to right with 18 small tick marks that pop in one by one",
+      "right": "Magnifier icon (Alarm) over a document, with a second counter 18 months"
+    },
+    "motion_in": "Timeline draws in 15 frames; Vinoth lower third wipes in at the bottom-left",
+    "hold": "Ticks keep appearing every 3 frames up to 18; magnifier sweeps side to side",
+    "out": "Timeline slides left 1920 px (push)",
+    "transition_to_next": {
+      "id": 1,
+      "name": "Slide push"
+    },
+    "sfx": "Soft paper rustle at the document; quiet tick per mark",
+    "music_intensity": 3,
+    "counters": [
+      {
+        "from": 0,
+        "to": 18,
+        "unit": "ticks"
+      }
+    ],
+    "lower_third": "Vinoth | Study in Germany (blocks 2, 3 s, holds 3 s)"
+  },
+  {
+    "id": 3,
+    "start": 6,
+    "end": 9,
+    "act": "1 Hook",
+    "narration": "After some time, you can switch to the EU Blue Card. But for those who",
+    "headline": "Job found? Blue Card next.",
+    "layout": "left-text-right-card",
+    "graphic": {
+      "left": "Headline stacked left, Snow with 'Blue Card' in Signal",
+      "centre": "Short arrow from the headline to the card",
+      "right": "Flat EU Blue Card shape (rounded rectangle with a ring of 12 small dots as a star circle, Amber) flips up from the bottom"
+    },
+    "motion_in": "Headline slides in from the left; card rises with a small flip in 14 frames (Snow)",
+    "hold": "Card shimmers with a light sweep and the dots rotate slowly",
+    "out": "Card and text fade left while the hazard stripe sweeps in",
+    "transition_to_next": {
+      "id": 2,
+      "name": "Hazard wipe"
+    },
+    "sfx": "Soft success chime at the card; whoosh at the exit",
+    "music_intensity": 3
+  },
+  {
+    "id": 4,
+    "start": 9,
+    "end": 12,
+    "act": "1 Hook",
+    "narration": "are thinking of going to Germany without a plan, who don't",
+    "headline": "No plan, no safety net.",
+    "layout": "three-columns",
+    "graphic": {
+      "left": "Map-pin icon on an outline of a country shape",
+      "centre": "Three question marks bob up and down",
+      "right": "Checklist with all boxes empty and dashed"
+    },
+    "motion_in": "Three columns drop in with a 4-frame stagger (Out)",
+    "hold": "Question marks float; empty boxes pulse once in Alarm",
+    "out": "Columns slide down and out in 8 frames (In)",
+    "transition_to_next": {
+      "id": 6,
+      "name": "Bar reveal"
+    },
+    "sfx": "Low rising tone; short pops on each icon",
+    "music_intensity": 4
+  },
+  {
+    "id": 5,
+    "start": 12,
+    "end": 15,
+    "act": "1 Hook",
+    "narration": "know these things... In this video, I'm going to tell you the secrets of",
+    "headline": "The secrets nobody mentions.",
+    "layout": "left-headline-right-lock",
+    "graphic": {
+      "left": "Headline in two lines, 'secrets' in Amber",
+      "centre": "Thin line connecting headline to icon",
+      "right": "Padlock icon (line, Amber) in a dashed ring; shackle opens and closes"
+    },
+    "motion_in": "Headline wipes in word by word (3 frames per word); lock scales from 80 to 100 %",
+    "hold": "Shackle opens 15 degrees and clicks shut; ring rotates",
+    "out": "Bars wipe up over the frame",
+    "transition_to_next": {
+      "id": 3,
+      "name": "Iris"
+    },
+    "sfx": "Lock click on the second beat; low whoosh",
+    "music_intensity": 4
+  },
+  {
+    "id": 6,
+    "start": 15,
+    "end": 18,
+    "act": "1 Hook",
+    "narration": "what students are genuinely facing. I meet 3-4 students a day, so I'm speaking from",
+    "headline": "3-4 students every day",
+    "layout": "number-over-icon-row",
+    "graphic": {
+      "left": "Label STUDENTS A DAY (Mist) under the number",
+      "centre": "Counter 0 to 4 (Alarm, 220 px) with a hyphen drawn, '3-4' shown as the range counter",
+      "right": "Row of four graduation-cap icons (Snow) that light up one by one"
+    },
+    "motion_in": "Number counts up in 12 frames; caps pop in with 4-frame stagger (Snap)",
+    "hold": "Caps light up in sequence and loop a soft pulse",
+    "out": "Row scales to 160 % and fades (zoom through)",
+    "transition_to_next": {
+      "id": 5,
+      "name": "Zoom through"
+    },
+    "sfx": "Four soft pops, one per cap; low pulse",
+    "music_intensity": 5,
+    "counters": [
+      {
+        "from": 0,
+        "to": 4,
+        "unit": "students a day",
+        "display": "3-4"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "start": 18,
+    "end": 21,
+    "act": "1 Hook",
+    "narration": "that experience. So maybe you won't get a job",
+    "headline": "No offer in 18 months?",
+    "layout": "grid-left-text-right",
+    "graphic": {
+      "left": "6 x 3 grid of calendar cells (18 cells) fills with Amber one cell every 3 frames, last cell turns Alarm with an X",
+      "centre": "",
+      "right": "Headline right, 'No offer' in Alarm; small label 18 MONTHS below"
+    },
+    "motion_in": "Cells fill from top-left; headline fades in on the right after 0.4 s",
+    "hold": "Last cell flips to Alarm and shakes 6 frames, 8 px",
+    "out": "Cells dim to Ink while the push slides left",
+    "transition_to_next": {
+      "id": 1,
+      "name": "Slide push"
+    },
+    "sfx": "Ticking fills; thud and short shake on the last cell",
+    "music_intensity": 5,
+    "counters": [
+      {
+        "from": 0,
+        "to": 18,
+        "unit": "cells filled"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "start": 21,
+    "end": 24,
+    "act": "1 Hook",
+    "narration": "offer in those 18 months. You do Uber Eats and",
+    "headline": "Uber Eats instead.",
+    "layout": "diagonal-route",
+    "graphic": {
+      "left": "Start dot labelled JOB HUNT (Mist) at the bottom-left",
+      "centre": "Diagonal dashed route line draws across; delivery-bag icon (Amber) travels along it",
+      "right": "Pin icon at the top-right end of the route"
+    },
+    "motion_in": "Route draws in 15 frames; bag icon starts moving",
+    "hold": "Bag loops along the route and repeats; a small counter 18 months fades at the corner",
+    "out": "Hazard stripe wipes across diagonally",
+    "transition_to_next": {
+      "id": 2,
+      "name": "Hazard wipe"
+    },
+    "sfx": "Scooter-style whir under the route; soft ping at the pin",
+    "music_intensity": 5
+  },
+  {
+    "id": 9,
+    "start": 24,
+    "end": 27,
+    "act": "1 Hook",
+    "narration": "run your own household. It's small, but you will never be able to grow,",
+    "headline": "Stuck. Never growing.",
+    "layout": "full-width-line-chart",
+    "graphic": {
+      "left": "Y axis label INCOME (Mist, 30 px)",
+      "centre": "Flat line chart drawing from left, rising slightly then flattening at a ceiling line (Alarm)",
+      "right": "Ceiling label NO GROWTH"
+    },
+    "motion_in": "Axes fade in; line draws left to right (Out) in 20 frames",
+    "hold": "Line keeps drawing; end dot pulses; ceiling line lowers 20 px (pressure)",
+    "out": "Chart pushes down off screen (In)",
+    "transition_to_next": {
+      "id": 4,
+      "name": "Cut with flash"
+    },
+    "sfx": "Low drone, rising tension; tick as the line hits the ceiling",
+    "music_intensity": 6
+  },
+  {
+    "id": 10,
+    "start": 27,
+    "end": 30,
+    "act": "1 Hook",
+    "narration": "and that's not why you went to Germany in the first place. So you have to take care",
+    "headline": "Not why you came.",
+    "layout": "arc-centre",
+    "graphic": {
+      "left": "Departure city dot and label HOME (Mist)",
+      "centre": "Plane icon follows an arc; the arc breaks into dashes and fades before the end",
+      "right": "Destination dot labelled GERMANY, dimmed"
+    },
+    "motion_in": "Arc draws from the left in 15 frames with the plane at the tip",
+    "hold": "Plane drifts, arc dissolves into dashes; destination dot flickers",
+    "out": "Plane and arc dissolve into the number on the next scene",
+    "transition_to_next": {
+      "id": 8,
+      "name": "Counter morph"
+    },
+    "sfx": "Plane flyby then a quiet falling tone; sub-hit on dissolve",
+    "music_intensity": 6
+  },
+  {
+    "id": 11,
+    "start": 30,
+    "end": 33,
+    "act": "2 Prepare",
+    "narration": "of 2-3 things. You are going to Germany. Learn German. Do 200-220 days",
+    "headline": "Do 2-3 things first.",
+    "layout": "left-number-right-stack",
+    "graphic": {
+      "left": "Counter 0 to 3 (Signal, 220 px) with label THINGS TO DO",
+      "centre": "",
+      "right": "Stack of three rounded rows; first row reads LEARN GERMAN (Signal), others are placeholder bars that fill in later"
+    },
+    "motion_in": "Counter runs to 3 in 12 frames; rows slide in from the right 4 frames apart",
+    "hold": "Rows breathe (2 % scale) and the first row highlights with a Signal outline",
+    "out": "Rows slide right off screen (push)",
+    "transition_to_next": {
+      "id": 1,
+      "name": "Slide push"
+    },
+    "sfx": "Soft click per row; steady beat enters",
+    "music_intensity": 5,
+    "counters": [
+      {
+        "from": 0,
+        "to": 3,
+        "unit": "things",
+        "display": "2-3"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "start": 33,
+    "end": 36,
+    "act": "2 Prepare",
+    "narration": "of learning German. That's enough. But at least do this",
+    "headline": "200-220 days. That's enough.",
+    "layout": "ring-centre",
+    "graphic": {
+      "left": "",
+      "centre": "Large progress ring (Signal) fills with a counter 0 to 220 and label DAYS inside; calendar ticks around the ring",
+      "right": "Small caption of German study: book icon (line)"
+    },
+    "motion_in": "Ring begins at 0 and starts filling; counter starts",
+    "hold": "Ring fills to 220 by 2 s; book icon bobs; ticks flash on each tenth",
+    "out": "Bars wipe up",
+    "transition_to_next": {
+      "id": 6,
+      "name": "Bar reveal"
+    },
+    "sfx": "Tick-tock rhythm that speeds up; chime at 220",
+    "music_intensity": 5,
+    "counters": [
+      {
+        "from": 0,
+        "to": 220,
+        "unit": "days",
+        "display": "200-220"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "start": 36,
+    "end": 39,
+    "act": "2 Prepare",
+    "narration": "much. You have to do this before coming to Germany. Not later.",
+    "headline": "Before you land. Not later.",
+    "layout": "split-top-bottom",
+    "graphic": {
+      "left": "Top half: checklist item GERMAN with a Signal check mark drawing",
+      "centre": "Divider line (Line colour) across the middle",
+      "right": "Bottom half: plane icon descending toward a runway line, with NOT LATER in Alarm"
+    },
+    "motion_in": "Top check draws in 8 frames; plane enters from the top-right",
+    "hold": "Plane keeps descending slowly; check mark glows",
+    "out": "Hard cut with a 3-frame flash",
+    "transition_to_next": {
+      "id": 4,
+      "name": "Cut with flash"
+    },
+    "sfx": "Check tick; engine whoosh; short stamp on NOT LATER",
+    "music_intensity": 5
+  },
+  {
+    "id": 14,
+    "start": 39,
+    "end": 42,
+    "act": "2 Prepare",
+    "narration": "It needs to be done today. You will get admission based on English",
+    "headline": "Do it today.",
+    "layout": "centre-timer",
+    "graphic": {
+      "left": "",
+      "centre": "Large countdown clock face (line, Snow) with a second hand that sweeps and a digital 00:00:03 that counts down",
+      "right": "Side strip on the right: ENGLISH = ADMISSION label (Mist, 30 px)"
+    },
+    "motion_in": "Clock scales in with a Snap; hand starts moving",
+    "hold": "Hand keeps sweeping; digits count down 3, 2, 1 and reset",
+    "out": "Iris closes on the clock face",
+    "transition_to_next": {
+      "id": 3,
+      "name": "Iris"
+    },
+    "sfx": "Clock tick at 2 per second; low hit on 'today'",
+    "music_intensity": 6,
+    "counters": [
+      {
+        "from": 3,
+        "to": 0,
+        "unit": "seconds countdown"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "start": 42,
+    "end": 45,
+    "act": "2 Prepare",
+    "narration": "proficiency in Germany. But you won't get a job. You will keep struggling and",
+    "headline": "Admission yes. Job no.",
+    "layout": "two-cards",
+    "graphic": {
+      "left": "Card A: ADMISSION with a Signal check mark",
+      "centre": "",
+      "right": "Card B: JOB with an Alarm cross"
+    },
+    "motion_in": "Cards flip in left then right, 5 frames apart (Out)",
+    "hold": "Check mark draws, cross draws; right card shakes 6 frames; the rest drift",
+    "out": "Both cards slide left (push)",
+    "transition_to_next": {
+      "id": 1,
+      "name": "Slide push"
+    },
+    "sfx": "Positive chime on the left card, then a dull buzz on the right",
+    "music_intensity": 6
+  },
+  {
+    "id": 16,
+    "start": 45,
+    "end": 48,
+    "act": "2 Prepare",
+    "narration": "running Uber Eats. So please avoid doing that. Because you think,",
+    "headline": "Stop delivering. Start preparing.",
+    "layout": "loop-centre",
+    "graphic": {
+      "left": "",
+      "centre": "Circular loop arrow around the delivery-bag icon (Alarm) spinning continuously",
+      "right": "Small caption (Mist) STRUGGLING"
+    },
+    "motion_in": "Loop arrow draws in 10 frames; bag scales in",
+    "hold": "Loop keeps spinning; bag bobs; the arrow turns Alarm to Amber",
+    "out": "Fade to Ink",
+    "transition_to_next": {
+      "id": 7,
+      "name": "Fade through ink"
+    },
+    "sfx": "Whir of a looping motor; fades out on the exit",
+    "music_intensity": 6
+  },
+  {
+    "id": 17,
+    "start": 48,
+    "end": 51,
+    "act": "2 Prepare",
+    "narration": "\"I will learn this later.\" \"I will go there and learn from",
+    "headline": "\"I'll learn it later.\"",
+    "layout": "quote-left",
+    "graphic": {
+      "left": "Giant quotation marks (Amber, 280 px) with the quote text in Snow",
+      "centre": "",
+      "right": "Calendar pages flipping, the word LATER struck through in Alarm"
+    },
+    "motion_in": "Quote types in word by word; pages start flipping",
+    "hold": "Pages keep flipping; strike-through draws across LATER at 1.5 s",
+    "out": "Zoom through into the next scene",
+    "transition_to_next": {
+      "id": 5,
+      "name": "Zoom through"
+    },
+    "sfx": "Page flips; strike swipe; soft thud",
+    "music_intensity": 5
+  },
+  {
+    "id": 18,
+    "start": 51,
+    "end": 54,
+    "act": "2 Prepare",
+    "narration": "people.\" These are the things I have heard a lot. But after going there, you won't",
+    "headline": "I've heard this a lot.",
+    "layout": "bubble-cascade",
+    "graphic": {
+      "left": "Headline left, 'a lot' in Amber",
+      "centre": "",
+      "right": "Three speech-bubble outlines stack and cascade in, the last one turns Alarm with NO JOB"
+    },
+    "motion_in": "Bubbles drop in with 4-frame stagger (Snap)",
+    "hold": "Bubbles bob; last bubble shakes 6 frames",
+    "out": "Hazard stripe sweeps",
+    "transition_to_next": {
+      "id": 2,
+      "name": "Hazard wipe"
+    },
+    "sfx": "Three soft pops; low hit on the last bubble",
+    "music_intensity": 6
+  },
+  {
+    "id": 19,
+    "start": 54,
+    "end": 57,
+    "act": "2 Prepare",
+    "narration": "get a job so easily. The situation is very bad. Germany has",
+    "headline": "Germany has changed.",
+    "layout": "headline-left-map-right",
+    "graphic": {
+      "left": "Headline stacked in two lines, 'changed' in Alarm",
+      "centre": "",
+      "right": "Abstract country outline with expanding pulse rings (Alarm) and a rotating dial"
+    },
+    "motion_in": "Headline slams in with Snap; outline draws in 12 frames",
+    "hold": "Rings expand and fade continuously; dial rotates",
+    "out": "Cut with flash into the Demat-test scene",
+    "transition_to_next": {
+      "id": 4,
+      "name": "Cut with flash"
+    },
+    "sfx": "Alarm ping; riser starts to build under the exit",
+    "music_intensity": 7
+  },
+  {
+    "id": 20,
+    "start": 57,
+    "end": 60,
+    "act": "3 The shift",
+    "narration": "changed massively. It is not like 2022 anymore. The",
+    "headline": "Not like 2022 anymore.",
+    "layout": "two-year-cards",
+    "graphic": {
+      "left": "Dim card with 2022 in Mist; a diagonal Alarm strike-through draws across it",
+      "centre": "Arrow from the old card to the new card",
+      "right": "Bright card labelled NOW with a pulsing Alarm outline"
+    },
+    "motion_in": "Left card slides in from the left, right card from the right, 4 frames apart (Out)",
+    "hold": "Year counter 2022 ticks forward in the middle; strike-through draws at 1 s; NOW card pulses",
+    "out": "Cards slide down and out (In)",
+    "transition_to_next": {
+      "id": 2,
+      "name": "Hazard wipe"
+    },
+    "sfx": "Low hit on the strike; clock-rewind whoosh on the arrow",
+    "music_intensity": 7,
+    "counters": [
+      {
+        "from": 2018,
+        "to": 2022,
+        "unit": "year",
+        "display": "2022"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "start": 60,
+    "end": 63,
+    "act": "3 The shift",
+    "narration": "competition has increased. They have introduced a Demat test for you. Think",
+    "headline": "Competition up. New test.",
+    "layout": "bars-left-sheet-right",
+    "graphic": {
+      "left": "Six vertical bars grow one after another, the last two in Alarm, with an upward arrow above",
+      "centre": "",
+      "right": "Exam sheet icon (rounded paper with lines and a pencil) drops in at 1 s with a NEW tag in Amber"
+    },
+    "motion_in": "Bars rise in a 3-frame stagger (Out)",
+    "hold": "Bars keep growing a few px and wobble; sheet drops in and the NEW tag blinks",
+    "out": "Bars and sheet scale to 160 % and fade (zoom through)",
+    "transition_to_next": {
+      "id": 5,
+      "name": "Zoom through"
+    },
+    "sfx": "Rising riser, impact when the sheet lands",
+    "music_intensity": 7
+  },
+  {
+    "id": 22,
+    "start": 63,
+    "end": 66,
+    "act": "3 The shift",
+    "narration": "about it. There is a test in which they ask questions",
+    "headline": "A test: chemistry, physics.",
+    "layout": "exam-sheet-centre",
+    "graphic": {
+      "left": "Atom icon (line, Signal) orbiting slowly",
+      "centre": "Large exam sheet with lines and checkbox answers, a pencil ticking rows",
+      "right": "Flask icon (line, Amber) bubbling"
+    },
+    "motion_in": "Sheet scales in from 80 % (Snap); atom and flask fly in from each side",
+    "hold": "Pencil ticks one row every 8 frames; atom electrons orbit; flask bubbles rise",
+    "out": "Everything slides left (push)",
+    "transition_to_next": {
+      "id": 1,
+      "name": "Slide push"
+    },
+    "sfx": "Pencil taps, glass-bubble sounds, soft whoosh",
+    "music_intensity": 7
+  },
+  {
+    "id": 23,
+    "start": 66,
+    "end": 69,
+    "act": "3 The shift",
+    "narration": "on chemistry and physics. Whereas your domain is completely different. You are",
+    "headline": "Your field? Completely different.",
+    "layout": "two-circles-apart",
+    "graphic": {
+      "left": "Large circle labelled CHEMISTRY + PHYSICS (Amber)",
+      "centre": "Not-equal sign (Alarm) pulsing between the circles",
+      "right": "Large circle labelled YOUR DOMAIN (Signal) with a small code icon"
+    },
+    "motion_in": "Circles grow from the centre outward to their places (Out), not-equal sign pops with Snap",
+    "hold": "Circles drift 10 px apart and back; dashed ring rotates around each",
+    "out": "Four vertical bars wipe up (bar reveal)",
+    "transition_to_next": {
+      "id": 6,
+      "name": "Bar reveal"
+    },
+    "sfx": "Two tones that clash, short buzz on the not-equal sign",
+    "music_intensity": 7
+  },
+  {
+    "id": 24,
+    "start": 69,
+    "end": 72,
+    "act": "3 The shift",
+    "narration": "going into IT. They are asking you that too. The point is, whatever you are going to",
+    "headline": "IT? Same test.",
+    "layout": "window-card-arrow",
+    "graphic": {
+      "left": "Exam sheet icon (small) on the left",
+      "centre": "Arrow arcs from the sheet to the window card; a rotating dashed ring around the arrow",
+      "right": "Code-window card (three dots, code lines) with a red question badge, then a red tick on the exam badge"
+    },
+    "motion_in": "Sheet slides in from the left, arrow draws in 12 frames, window card pops in (Snap)",
+    "hold": "Code lines type in one by one; badge flips from ? to !; arrow pulses",
+    "out": "Iris closes on the window card",
+    "transition_to_next": {
+      "id": 3,
+      "name": "Iris"
+    },
+    "sfx": "Typing clicks, short alert ping, riser",
+    "music_intensity": 8
+  },
+  {
+    "id": 25,
+    "start": 72,
+    "end": 75,
+    "act": "3 The shift",
+    "narration": "do, if you are going to master it, especially, and you are expecting something from Germany,",
+    "headline": "Master it. Expect results.",
+    "layout": "headline-left-target-right",
+    "graphic": {
+      "left": "Headline stacked in two lines, 'Master it.' in Snow and 'Expect results.' in Amber",
+      "centre": "",
+      "right": "Bullseye target of four rings; an arrow flies in and lands in the centre, shockwave ring expands"
+    },
+    "motion_in": "Headline words in 3-frame stagger; target scales in (Out)",
+    "hold": "Arrow lands at 1 s with a ring shockwave; the target keeps pulsing; the headline holds",
+    "out": "Fade through Ink",
+    "transition_to_next": {
+      "id": 7,
+      "name": "Fade through ink"
+    },
+    "sfx": "Whoosh-thunk of the arrow, soft impact, reverb tail",
+    "music_intensity": 7
+  },
+  {
+    "id": 26,
+    "start": 75,
+    "end": 78,
+    "act": "3 The shift",
+    "narration": "there is some result in my hand. They have introduced a Demat test. It's so",
+    "headline": "So difficult.",
+    "layout": "gauge-centre",
+    "graphic": {
+      "left": "Label EXAM DIFFICULTY (Mist, 30 px)",
+      "centre": "Semicircle gauge from Signal through Amber to Alarm; needle sweeps from left to the red zone and trembles",
+      "right": "Small tag NEW under the gauge in Amber"
+    },
+    "motion_in": "Gauge draws in 12 frames; needle starts at the left (Out)",
+    "hold": "Needle sweeps to the red zone by 1.2 s then trembles; the red zone pulses",
+    "out": "Hard cut with a 3-frame flash",
+    "transition_to_next": {
+      "id": 4,
+      "name": "Cut with flash"
+    },
+    "sfx": "Rising tone as the needle sweeps; alarm hit when it reaches red",
+    "music_intensity": 8
+  },
+  {
+    "id": 27,
+    "start": 78,
+    "end": 81,
+    "act": "3 The shift",
+    "narration": "difficult. Think about it. Why is all this happening? Because they want quality applicants. They",
+    "headline": "Why? They want quality.",
+    "layout": "funnel-left-check-right",
+    "graphic": {
+      "left": "Wide funnel outline; many small dots (Mist) fall in from the top and a few pass through to the bottom",
+      "centre": "",
+      "right": "Large Signal shield with a check, labelled QUALITY, receiving the dots that passed"
+    },
+    "motion_in": "Funnel draws top to bottom in 14 frames; dots begin to fall",
+    "hold": "Dots keep falling; most are caught on the funnel walls (Alarm flash), a few reach the shield; shield glows each time",
+    "out": "Alarm hazard stripe wipes across",
+    "transition_to_next": {
+      "id": 2,
+      "name": "Hazard wipe"
+    },
+    "sfx": "Dot patter, click for each rejected dot, chime when one passes",
+    "music_intensity": 8
+  },
+  {
+    "id": 28,
+    "start": 81,
+    "end": 84,
+    "act": "3 The shift",
+    "narration": "don't want to turn into Canada. What happened in Canada? Students used to make fake",
+    "headline": "Don't become Canada.",
+    "layout": "arrow-between-cards",
+    "graphic": {
+      "left": "Card GERMANY (Signal outline) with a small shield",
+      "centre": "Arrow from the Germany card curving toward Canada, then a red NOT THIS cross over it",
+      "right": "Card CANADA (Alarm outline) with a warning triangle, slightly tilted"
+    },
+    "motion_in": "Germany card slides in from the left, Canada card from the right (Out), arrow draws in 10 frames",
+    "hold": "Cross draws over the arrow at 1.2 s; Canada card shakes 6 frames, 8 px; warning triangle pulses",
+    "out": "Four vertical bars wipe up",
+    "transition_to_next": {
+      "id": 6,
+      "name": "Bar reveal"
+    },
+    "sfx": "Low warning tone, stamp hit on the cross",
+    "music_intensity": 9
+  },
+  {
+    "id": 29,
+    "start": 84,
+    "end": 87,
+    "act": "3 The shift",
+    "narration": "documents and go. Canada understood what was happening. They",
+    "headline": "Fake documents. Caught.",
+    "layout": "document-stack-scan",
+    "graphic": {
+      "left": "Stack of five document sheets rising one by one",
+      "centre": "A scanner bar (Amber line) sweeps down the stack; the top sheet gets a red FAKE stamp",
+      "right": "Magnifier icon follows the scanner and lands on the stamp"
+    },
+    "motion_in": "Sheets stack up in a 3-frame stagger (Out)",
+    "hold": "Scanner sweeps down twice; the stamp slams in at 1.4 s with an 8 px shake; magnifier zooms in on it",
+    "out": "Cut with 3-frame flash",
+    "transition_to_next": {
+      "id": 4,
+      "name": "Cut with flash"
+    },
+    "sfx": "Paper shuffle, scanner beep, stamp thud",
+    "music_intensity": 9
+  },
+  {
+    "id": 30,
+    "start": 87,
+    "end": 90,
+    "act": "3 The shift",
+    "narration": "closed their immigration. Germany was just in control. There were a lot of students coming.",
+    "headline": "Canada closed its doors.",
+    "layout": "gate-closing-vs-open",
+    "graphic": {
+      "left": "Gate doors (two panels) slide together over CANADA, ending in an Alarm lock",
+      "centre": "",
+      "right": "Germany side: many small arrows (students) flow in a steady stream and stay in the Signal lane, labelled IN CONTROL"
+    },
+    "motion_in": "Panels slide in from the sides in 12 frames (In-out)",
+    "hold": "Gate closes with a 6-frame shake at 0.8 s; the lock clicks; arrows keep flowing on the right",
+    "out": "Zoom through into the next act",
+    "transition_to_next": {
+      "id": 5,
+      "name": "Zoom through"
+    },
+    "sfx": "Heavy door thud, lock click, then a calmer pulse for 'in control'",
+    "music_intensity": 8
+  },
+  {
+    "id": 31,
+    "start": 90,
+    "end": 93,
+    "act": "3 The shift",
+    "narration": "But they don't want Germany to become what Canada became, with so many students coming",
+    "headline": "Not another Canada.",
+    "layout": "flood-left-wall-right",
+    "graphic": {
+      "left": "A river of small student dots (Mist) flowing in from the left edge, label ALL APPLYING (Mist, 30 px)",
+      "centre": "",
+      "right": "A tall wall bar on the right filling from the bottom with Alarm and the label FULL"
+    },
+    "motion_in": "Dots stream in from the left in 12 frames; the wall rises (Out)",
+    "hold": "Dots keep flowing and pile up against the wall; the fill reaches the top at 1.5 s and the wall pulses",
+    "out": "Hazard stripe sweeps across",
+    "transition_to_next": {
+      "id": 2,
+      "name": "Hazard wipe"
+    },
+    "sfx": "Crowd murmur swell; low hit when the wall hits FULL",
+    "music_intensity": 8
+  },
+  {
+    "id": 32,
+    "start": 93,
+    "end": 96,
+    "act": "3 The shift",
+    "narration": "from India. We don't want this. We want proper quality. How will you",
+    "headline": "Quality, not quantity.",
+    "layout": "scale-balance",
+    "graphic": {
+      "left": "Left pan piled with many small grey dots, rising (light)",
+      "centre": "Balance beam with a pivot; the beam tilts and settles",
+      "right": "Right pan holding one large Signal shield, sinking (heavy)"
+    },
+    "motion_in": "Beam draws in and tilts from level to the right in 18 frames (Snap)",
+    "hold": "The right pan settles; beam rocks 2 degrees; grey dots tremble",
+    "out": "Four vertical bars wipe up",
+    "transition_to_next": {
+      "id": 6,
+      "name": "Bar reveal"
+    },
+    "sfx": "Metal creak of the scale, soft weight thud when it settles",
+    "music_intensity": 8
+  },
+  {
+    "id": 33,
+    "start": 96,
+    "end": 99,
+    "act": "3 The shift",
+    "narration": "get quality? Through a test. So, they have introduced a Demat test for the entrance exam. No matter",
+    "headline": "Quality? Through a test.",
+    "layout": "three-step-pipeline",
+    "graphic": {
+      "left": "Step 1 node QUALITY (Mist ring with a shield icon)",
+      "centre": "Step 2 node TEST (Amber ring with an exam sheet icon), connected by an arrow",
+      "right": "Step 3 node ENTRANCE (Signal ring with a door icon), connected by an arrow"
+    },
+    "motion_in": "Nodes pop in left to right 5 frames apart; arrows draw between them (Out)",
+    "hold": "A bright pulse travels along the arrows from node 1 to node 3 and lights each ring in turn",
+    "out": "Iris closes on node 3",
+    "transition_to_next": {
+      "id": 3,
+      "name": "Iris"
+    },
+    "sfx": "Three rising ticks, one for each node, then a soft chime",
+    "music_intensity": 7
+  },
+  {
+    "id": 34,
+    "start": 99,
+    "end": 102,
+    "act": "3 The shift",
+    "narration": "what you say, after giving the test, you will get",
+    "headline": "Pass the test. Get admission.",
+    "layout": "sheet-to-letter",
+    "graphic": {
+      "left": "Exam sheet with a Signal tick drawing in at the top",
+      "centre": "Arrow arcing from the sheet to the letter",
+      "right": "Admission letter (envelope with a seal in Amber) sliding in and opening"
+    },
+    "motion_in": "Sheet slides in from the left; tick draws in 8 frames; letter slides in (Out)",
+    "hold": "Tick glows; letter flap opens and a card rises out; seal pulses",
+    "out": "Cut with a 3-frame flash into the visa warning",
+    "transition_to_next": {
+      "id": 4,
+      "name": "Cut with flash"
+    },
+    "sfx": "Stamp tick, paper slide, a bright rise that stops sharply on the flash",
+    "music_intensity": 7
+  },
+  {
+    "id": 35,
+    "start": 102,
+    "end": 105,
+    "act": "4 The fork",
+    "narration": "admission. It doesn't matter. It's a visa. You won't get a visa.",
+    "headline": "Admission isn't a visa.",
+    "layout": "letter-vs-visa-split",
+    "graphic": {
+      "left": "Small admission letter with a Signal tick, a grey diagonal line through the word ENOUGH",
+      "centre": "Divider with VS in Mist",
+      "right": "Visa card (rounded rectangle with a photo-less chip frame) with an Alarm stamp NO VISA"
+    },
+    "motion_in": "Both sides slide in from their edges (Out) with 3 frames between them",
+    "hold": "The stamp slams in at 1 s with an 8 px shake and the card tilts 6 degrees; the letter dims",
+    "out": "Everything slides left (push)",
+    "transition_to_next": {
+      "id": 1,
+      "name": "Slide push"
+    },
+    "sfx": "Soft paper sound, then a heavy stamp thud with a short sting",
+    "music_intensity": 6
+  },
+  {
+    "id": 36,
+    "start": 105,
+    "end": 108,
+    "act": "4 The fork",
+    "narration": "It matters. Along with that, there are a lot of students asking, should I go to a private or a public",
+    "headline": "Private or public?",
+    "layout": "fork-split",
+    "graphic": {
+      "left": "Left path labelled PRIVATE (Amber) leading off to the left",
+      "centre": "A road that splits at a fork; a big question mark floats over the junction",
+      "right": "Right path labelled PUBLIC (Signal) leading off to the right"
+    },
+    "motion_in": "The single road draws up from the bottom in 12 frames, then splits into two (Out)",
+    "hold": "Question mark bobs; a dot (student) walks up the road and hesitates at the fork; both paths glow in turn",
+    "out": "Zoom through into the next scene",
+    "transition_to_next": {
+      "id": 5,
+      "name": "Zoom through"
+    },
+    "sfx": "Footsteps on the road, a hesitation beat, two soft tones for the paths",
+    "music_intensity": 5
+  },
+  {
+    "id": 37,
+    "start": 108,
+    "end": 111,
+    "act": "4 The fork",
+    "narration": "university? Tell me one thing. Why would anyone go to a",
+    "headline": "Why go private at all?",
+    "layout": "question-centre-chips",
+    "graphic": {
+      "left": "Chip PRIVATE UNIVERSITY (Amber outline) orbiting the question mark",
+      "centre": "Giant question mark inside a dashed ring",
+      "right": "Chip GERMANY (Mist outline) orbiting on the opposite side"
+    },
+    "motion_in": "Question mark scales in with Snap; chips glide in on their orbits",
+    "hold": "Chips orbit slowly; the question mark pulses once per second; ring rotates",
+    "out": "Fade through Ink",
+    "transition_to_next": {
+      "id": 7,
+      "name": "Fade through ink"
+    },
+    "sfx": "Low 'thinking' pad note, soft orbit whoosh",
+    "music_intensity": 5
+  },
+  {
+    "id": 38,
+    "start": 111,
+    "end": 114,
+    "act": "4 The fork",
+    "narration": "private university in Germany? I don't know. Why are you going",
+    "headline": "I don't know.",
+    "layout": "signpost-left-headline-right",
+    "graphic": {
+      "left": "Signpost with three blank arrow signs that swing on the post, one pointing nowhere",
+      "centre": "",
+      "right": "Headline in two lines, 'know' in Amber, with a shrug-style small caption WHY PAY FOR IT? (Mist)"
+    },
+    "motion_in": "Signpost grows from the ground in 12 frames; headline types in word by word",
+    "hold": "Signs swing in opposite directions; caption fades in at 1.2 s; post sways 2 degrees",
+    "out": "Four vertical bars wipe up",
+    "transition_to_next": {
+      "id": 6,
+      "name": "Bar reveal"
+    },
+    "sfx": "Wood creak of the signs, quiet beat of silence on the headline",
+    "music_intensity": 5
+  },
+  {
+    "id": 39,
+    "start": 114,
+    "end": 117,
+    "act": "4 The fork",
+    "narration": "to Germany? It's free education. If you have a high CGPA, then you will",
+    "headline": "Free education in Germany.",
+    "layout": "price-tag-centre",
+    "graphic": {
+      "left": "Small label PUBLIC UNIVERSITY (Mist) top left",
+      "centre": "Large price tag (Signal outline) with EUR 0 TUITION, the tag swings on its string and a small sparkle sweeps across",
+      "right": "Small chip HIGH CGPA (Amber) arriving from the right at 1.5 s"
+    },
+    "motion_in": "Tag drops in on its string with a swing (Snap)",
+    "hold": "Tag swings 8 degrees, sparkle sweeps across at 1 s; the CGPA chip slides in",
+    "out": "Counter morph: EUR 0 morphs into the CGPA meter",
+    "transition_to_next": {
+      "id": 8,
+      "name": "Counter morph"
+    },
+    "sfx": "Cash-register ding reversed into a soft chime, sparkle sound",
+    "music_intensity": 5,
+    "counters": [
+      {
+        "from": 4000,
+        "to": 0,
+        "unit": "EUR tuition",
+        "display": "EUR 0"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "start": 117,
+    "end": 120,
+    "act": "4 The fork",
+    "narration": "get into a public university. A high CGPA is good. Your grades are all good. If",
+    "headline": "High CGPA, public university.",
+    "layout": "meter-left-building-right",
+    "graphic": {
+      "left": "Vertical CGPA meter filling to HIGH (Signal) with tick marks and a label CGPA",
+      "centre": "Arrow from the meter to the building",
+      "right": "University building icon (columns and a pediment, Signal) with the door opening and a green glow"
+    },
+    "motion_in": "Meter bar fills in 20 frames (Out); the arrow draws; the building pops in with Snap",
+    "hold": "Meter reaches HIGH at 1 s, building door opens and glows; small grade chips (A, A, A) float up",
+    "out": "Hazard stripe sweeps across",
+    "transition_to_next": {
+      "id": 2,
+      "name": "Hazard wipe"
+    },
+    "sfx": "Rising tone as the meter fills, door-open chime",
+    "music_intensity": 5
+  },
+  {
+    "id": 41,
+    "start": 120,
+    "end": 123,
+    "act": "4 The fork",
+    "narration": "you don't have it, then you will go to a private university. You will go to a private university, where",
+    "headline": "No CGPA? Private it is.",
+    "layout": "stairs-down-private",
+    "graphic": {
+      "left": "Small CGPA meter, low (Alarm fill at about 20 %), label CGPA",
+      "centre": "Staircase descending from the top-left to the bottom-right; a student dot (Snow) walks down the steps",
+      "right": "Amber door labelled PRIVATE at the bottom of the stairs, slightly open"
+    },
+    "motion_in": "Stairs draw step by step in 12 frames (Out); the dot appears at the top",
+    "hold": "Dot descends one step every 5 frames, bobbing; the door light brightens as it nears; meter fill flickers",
+    "out": "Four vertical bars wipe up",
+    "transition_to_next": {
+      "id": 6,
+      "name": "Bar reveal"
+    },
+    "sfx": "Descending footsteps, a low tone sinking in pitch",
+    "music_intensity": 5
+  },
+  {
+    "id": 42,
+    "start": 123,
+    "end": 126,
+    "act": "4 The fork",
+    "narration": "you are paying a tuition of 15,000-20,000 euros. Then you are also studying in Germany. You",
+    "headline": "15,000-20,000 euros in tuition.",
+    "layout": "price-range-centre",
+    "graphic": {
+      "left": "Stack of coins growing (Amber) on the left",
+      "centre": "Big range counter 15,000 to 20,000 (Alarm, 200 px) with a thin range bar below it showing the low and high ends",
+      "right": "Wallet icon (line) on the right, its sides opening"
+    },
+    "motion_in": "Counter runs from 0 up to 15,000 then slides to the 20,000 end of the range; bar draws left to right",
+    "hold": "Coins keep stacking; the counter pulses at the high end; wallet flaps open",
+    "out": "Iris closes on the counter",
+    "transition_to_next": {
+      "id": 3,
+      "name": "Iris"
+    },
+    "sfx": "Coin clinks that rise in pitch, cash-register ding at 20,000",
+    "music_intensity": 6,
+    "counters": [
+      {
+        "from": 0,
+        "to": 20000,
+        "unit": "euros per year",
+        "display": "15,000-20,000"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "start": 126,
+    "end": 129,
+    "act": "4 The fork",
+    "narration": "are also learning German. You should go to a good English-speaking country. So,",
+    "headline": "Study and learn German.",
+    "layout": "plus-equation",
+    "graphic": {
+      "left": "Chip STUDY IN GERMANY (Amber outline) with a book icon",
+      "centre": "A big plus sign (Snow) between the chips, then an equals sign",
+      "right": "Chip LEARN GERMAN (Signal outline) with a speech-bubble icon, and a small result chip +EXTRA COST (Alarm) after the equals sign"
+    },
+    "motion_in": "Chips slide in from the sides, the plus pops with Snap, the result chip arrives at 1.2 s",
+    "hold": "The plus rotates 90 degrees once; the result chip pulses; icons bob",
+    "out": "Slide push to the left",
+    "transition_to_next": {
+      "id": 1,
+      "name": "Slide push"
+    },
+    "sfx": "Two soft clicks for the chips, a sum-chime on the equals sign",
+    "music_intensity": 5
+  },
+  {
+    "id": 44,
+    "start": 129,
+    "end": 132,
+    "act": "4 The fork",
+    "narration": "all the consultants in the market who are sending you to",
+    "headline": "Consultants pushing private schools.",
+    "layout": "megaphone-arrows",
+    "graphic": {
+      "left": "Megaphone icon (Amber) with sound arcs expanding, label CONSULTANTS",
+      "centre": "A flow of arrows leaving the megaphone and heading right",
+      "right": "Stack of cards labelled PRIVATE UNIVERSITY (Alarm outline) receiving the arrows"
+    },
+    "motion_in": "Megaphone scales in from the left (Snap); arrows stream out in a 3-frame stagger",
+    "hold": "Arcs expand and fade repeatedly; arrows keep streaming; the cards pulse each time one lands",
+    "out": "Hazard stripe sweeps across",
+    "transition_to_next": {
+      "id": 2,
+      "name": "Hazard wipe"
+    },
+    "sfx": "Megaphone crackle, repeating ping as each arrow lands",
+    "music_intensity": 6
+  },
+  {
+    "id": 45,
+    "start": 132,
+    "end": 135,
+    "act": "4 The fork",
+    "narration": "private German universities, first of all, join your hands and tell them no. Because",
+    "headline": "Tell them no.",
+    "layout": "stop-sign-centre",
+    "graphic": {
+      "left": "Cards PRIVATE UNIVERSITY tumbling off to the left and fading",
+      "centre": "Large octagon stop sign (Alarm) with the word NO and a thin shockwave ring",
+      "right": "Small Signal check mark and caption NO BENEFIT (Mist) on the right"
+    },
+    "motion_in": "Octagon slams in with Snap from 160 % scale (6 frames); cards tumble in from the top",
+    "hold": "Shockwave rings expand twice; the cards keep falling away; caption fades in at 1.2 s",
+    "out": "Cut with a 3-frame flash",
+    "transition_to_next": {
+      "id": 4,
+      "name": "Cut with flash"
+    },
+    "sfx": "Hard impact on the octagon, falling-paper whoosh",
+    "music_intensity": 6
+  },
+  {
+    "id": 46,
+    "start": 135,
+    "end": 138,
+    "act": "4 The fork",
+    "narration": "there is no benefit. You have to learn German. You have to pay money. If it's",
+    "headline": "No benefit. Just cost.",
+    "layout": "ledger-rows",
+    "graphic": {
+      "left": "Row 1: LEARN GERMAN with a red minus",
+      "centre": "Row 2: PAY MONEY with a red minus",
+      "right": "Row 3: BENEFIT with a big red cross and a dashed empty bar"
+    },
+    "motion_in": "Ledger card slides up (Out); rows enter one by one 5 frames apart; the cross draws last",
+    "hold": "Minus signs blink; the cross draws at 1.5 s and the bar stays empty; rows breathe",
+    "out": "Zoom through",
+    "transition_to_next": {
+      "id": 5,
+      "name": "Zoom through"
+    },
+    "sfx": "Pen tick for each row, a final dull buzz on the cross",
+    "music_intensity": 5
+  },
+  {
+    "id": 47,
+    "start": 138,
+    "end": 141,
+    "act": "4 The fork",
+    "narration": "good, then you can go to the UK. You can go to the US. You can go to Canada. You",
+    "headline": "UK, US, Canada instead.",
+    "layout": "globe-pins",
+    "graphic": {
+      "left": "Globe outline (Line colour) with latitude and longitude lines slowly rotating",
+      "centre": "Three pins dropping onto the globe, one at a time",
+      "right": "Labels UK, US, CANADA next to the pins (Signal)"
+    },
+    "motion_in": "Globe draws in 12 frames; pins drop with Snap one every 6 frames",
+    "hold": "Globe rotates continuously; each pin pulses when it lands; the labels pop out",
+    "out": "Four vertical bars wipe up",
+    "transition_to_next": {
+      "id": 6,
+      "name": "Bar reveal"
+    },
+    "sfx": "Soft pin-drop sounds for each country, a gentle ocean-ambience pad",
+    "music_intensity": 5
+  },
+  {
+    "id": 48,
+    "start": 141,
+    "end": 144,
+    "act": "4 The fork",
+    "narration": "can go to Australia. English-speaking countries are available. How will you get into a public university? You",
+    "headline": "English-speaking countries are open.",
+    "layout": "chips-row-english",
+    "graphic": {
+      "left": "Chip UK (Signal)",
+      "centre": "Chip US, chip CANADA, chip AUSTRALIA in a row, each with a small EN speech bubble, a glow runs along the row",
+      "right": "Large Signal check mark at the right end"
+    },
+    "motion_in": "Chips slide in from below in a 4-frame stagger; Australia arrives last with Snap",
+    "hold": "The glow travels along the chips; check mark draws at 1.5 s; speech bubbles blink in turn",
+    "out": "Iris closes on the check mark",
+    "transition_to_next": {
+      "id": 3,
+      "name": "Iris"
+    },
+    "sfx": "Four rising ticks, a success chime on the check mark",
+    "music_intensity": 5
+  },
+  {
+    "id": 49,
+    "start": 144,
+    "end": 147,
+    "act": "4 The fork",
+    "narration": "should have a good CGPA. You should have a good CGPA. Because public universities do research. You",
+    "headline": "You need a good CGPA.",
+    "layout": "echo-cgpa-left-research-right",
+    "graphic": {
+      "left": "Giant CGPA text (Signal) with an echo, a second outlined copy appearing behind it and expanding",
+      "centre": "",
+      "right": "Research icon (flask over an open book, Amber) with a caption PUBLIC UNIVERSITIES DO RESEARCH (Mist)"
+    },
+    "motion_in": "CGPA text scales in (Snap); the echo copy follows 6 frames later",
+    "hold": "The echo ripples outward twice (the repeated line in the narration); the flask bubbles; caption fades in",
+    "out": "Fade through Ink",
+    "transition_to_next": {
+      "id": 7,
+      "name": "Fade through ink"
+    },
+    "sfx": "Echo/reverb on the first hit, soft bubbling",
+    "music_intensity": 5
+  },
+  {
+    "id": 50,
+    "start": 147,
+    "end": 150,
+    "act": "4 The fork",
+    "narration": "will not get in if you don't have research in your profile. How do you do research? You",
+    "headline": "No research? No place.",
+    "layout": "profile-card-slot",
+    "graphic": {
+      "left": "Profile card (rounded rectangle) with name bar, CGPA chip (Signal tick) and a dashed empty slot RESEARCH (Alarm)",
+      "centre": "",
+      "right": "Question label HOW DO YOU DO RESEARCH? (Amber) with a pulsing question mark"
+    },
+    "motion_in": "Card slides in from the left (Out); the dashed slot blinks; question label types in",
+    "hold": "Empty slot pulses Alarm every 20 frames; the question mark bobs; a cursor blinks in the slot",
+    "out": "Hazard stripe sweeps across",
+    "transition_to_next": {
+      "id": 2,
+      "name": "Hazard wipe"
+    },
+    "sfx": "UI card sound, a gentle hollow tone on the empty slot",
+    "music_intensity": 5
+  },
+  {
+    "id": 51,
+    "start": 150,
+    "end": 153,
+    "act": "4 The fork",
+    "narration": "don't know. Go to wyamgrad.com. Sign up. You",
+    "headline": "Start on a research platform.",
+    "layout": "browser-window-signup",
+    "graphic": {
+      "left": "",
+      "centre": "Browser window (Panel card with three dots and an address bar showing a generic placeholder, not the site name), with a SIGN UP button (Signal) and a cursor arrow that moves to it and clicks",
+      "right": "Small caption RESEARCH PLATFORM (Mist, 30 px) with a magnifier icon"
+    },
+    "motion_in": "Browser window rises in from below (Out); the address bar fills with a loading line",
+    "hold": "Cursor glides to SIGN UP at 1 s, the button depresses with a ripple and turns into a Signal tick",
+    "out": "Four vertical bars wipe up",
+    "transition_to_next": {
+      "id": 6,
+      "name": "Bar reveal"
+    },
+    "sfx": "Keyboard clicks, a mouse click, a soft confirmation chime",
+    "music_intensity": 5
+  },
+  {
+    "id": 52,
+    "start": 153,
+    "end": 156,
+    "act": "4 The fork",
+    "narration": "can join a research group and do research with someone else. Or, go to the discussions",
+    "headline": "Join a research group.",
+    "layout": "network-join-left-bubble-right",
+    "graphic": {
+      "left": "Network of five linked nodes (Signal) around a flask icon; a sixth node (Amber, you) moves in and links up",
+      "centre": "",
+      "right": "Two chat bubbles (Mist outline) that pop in, labelled DISCUSSIONS (Mist, 30 px)"
+    },
+    "motion_in": "Nodes appear one by one 3 frames apart; the new node glides in on a curve (Out)",
+    "hold": "Links pulse in sequence; the new node settles with a ring pulse; bubbles bob and a typing dot animation runs",
+    "out": "Iris closes on the new node",
+    "transition_to_next": {
+      "id": 3,
+      "name": "Iris"
+    },
+    "sfx": "Link-up ticks, soft pop for each bubble",
+    "music_intensity": 5
+  },
+  {
+    "id": 53,
+    "start": 156,
+    "end": 159,
+    "act": "4 The fork",
+    "narration": "and chat with people. Just start chatting. Four more people are going to Germany. You",
+    "headline": "Just start chatting.",
+    "layout": "chat-thread-counter",
+    "graphic": {
+      "left": "Chat thread card with three messages popping in, the last with typing dots",
+      "centre": "",
+      "right": "Counter 0 to 4 (Signal, 200 px) with label MORE PEOPLE GOING TO GERMANY and four small pin icons lighting up one by one"
+    },
+    "motion_in": "Chat card slides in from the left (Out); counter runs to 4 in 12 frames",
+    "hold": "Messages keep arriving with a 10-frame rhythm; pins light up one per counter step; counter pulses at 4",
+    "out": "Slide push to the left",
+    "transition_to_next": {
+      "id": 1,
+      "name": "Slide push"
+    },
+    "sfx": "Message pops, four rising ticks for the pins",
+    "music_intensity": 5,
+    "counters": [
+      {
+        "from": 0,
+        "to": 4,
+        "unit": "more people going to Germany",
+        "display": "4"
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "start": 159,
+    "end": 162,
+    "act": "4 The fork",
+    "narration": "can start a group with them. But do this. You",
+    "headline": "Start your own group.",
+    "layout": "group-ring-forming",
+    "graphic": {
+      "left": "",
+      "centre": "Five dots (you in Amber, four in Signal) travelling in from the corners to form a ring; a dashed ring draws around them and a tag YOUR GROUP appears",
+      "right": ""
+    },
+    "motion_in": "Dots move to their ring positions with a 3-frame stagger (Out); ring draws in 12 frames",
+    "hold": "The ring rotates slowly and pulses; tag fades in at 1 s; links appear between neighbours",
+    "out": "Zoom through into the next scene",
+    "transition_to_next": {
+      "id": 5,
+      "name": "Zoom through"
+    },
+    "sfx": "Dots snapping into place with ticks, a soft whoosh and a chime when the ring closes",
+    "music_intensity": 5
+  },
+  {
+    "id": 55,
+    "start": 162,
+    "end": 165,
+    "act": "4 The fork",
+    "narration": "can do this till the last moment. But if you don't do it, then",
+    "headline": "Keep going until the last moment.",
+    "layout": "timeline-deadline-bar",
+    "graphic": {
+      "left": "Calendar icon at the start of the bar",
+      "centre": "Horizontal timeline bar with a marker moving from the left towards a flag labelled LAST MOMENT; the bar changes from Signal to Amber to Alarm as it advances",
+      "right": "Flag at the right end with a countdown ring"
+    },
+    "motion_in": "Bar draws left to right in 15 frames (Out); the marker appears at the start",
+    "hold": "Marker advances slowly with a trail; the bar turns Amber then Alarm near the flag; ring around the flag fills",
+    "out": "Fade through Ink into the next act",
+    "transition_to_next": {
+      "id": 7,
+      "name": "Fade through ink"
+    },
+    "sfx": "Soft ticking clock, a rising tone, then a held note on the flag",
+    "music_intensity": 5
+  },
+  {
+    "id": 56,
+    "start": 165,
+    "end": 168,
+    "act": "5 The map",
+    "narration": "you have to come and get admission. There are different types of",
+    "headline": "Different types of universities.",
+    "layout": "campus-skyline-row",
+    "graphic": {
+      "left": "Building 1 (columns and pediment, Amber)",
+      "centre": "Building 2 (tall tower with gear detail, Signal) in the middle, slightly taller",
+      "right": "Building 3 (low wide building with a flat roof, Mist)"
+    },
+    "motion_in": "Buildings rise from the ground line in a 4-frame stagger (Out), ground line draws first",
+    "hold": "Windows light up in sequence; small flags wave; the ground line scrolls 20 px",
+    "out": "Four vertical bars wipe up",
+    "transition_to_next": {
+      "id": 6,
+      "name": "Bar reveal"
+    },
+    "sfx": "Soft rising pad, a gentle arpeggio note as each building lands",
+    "music_intensity": 4
+  },
+  {
+    "id": 57,
+    "start": 168,
+    "end": 171,
+    "act": "5 The map",
+    "narration": "universities in Germany. There is a technical university. And there is a university",
+    "headline": "A technical university.",
+    "layout": "two-column-types",
+    "graphic": {
+      "left": "Column 1: card TECHNICAL UNIVERSITY (Signal outline) with a gear and compass icon",
+      "centre": "Thin divider line (Line colour) with AND between",
+      "right": "Column 2: card UNIVERSITY OF APPLIED SCIENCES (Amber outline) with a toolbox icon, arriving at 1.2 s"
+    },
+    "motion_in": "Left card slides in from the left (Out); the right card slides in from the right and pops with Snap",
+    "hold": "Icons rotate and bob; the left card glows first, then the right card glows; text underlines in the card colours",
+    "out": "Iris closes on the left card",
+    "transition_to_next": {
+      "id": 3,
+      "name": "Iris"
+    },
+    "sfx": "Two soft tones, one per card, then a light chime",
+    "music_intensity": 4
+  },
+  {
+    "id": 58,
+    "start": 171,
+    "end": 174,
+    "act": "5 The map",
+    "narration": "of applied sciences. See, there is a technical university. This level of university. The",
+    "headline": "Technical university: top level.",
+    "layout": "level-ladder",
+    "graphic": {
+      "left": "Ladder with three rungs; labels on the left rungs APPLIED, OTHER",
+      "centre": "Rung at the top highlighted in Signal with the label TECHNICAL, a star lighting up",
+      "right": "Arrow pointing up along the ladder with the words THIS LEVEL (Amber)"
+    },
+    "motion_in": "Ladder grows from the bottom in 12 frames; rungs pop in one by one",
+    "hold": "A marker climbs the ladder to the top rung, the star lights, the rung glows",
+    "out": "Slide push to the left",
+    "transition_to_next": {
+      "id": 1,
+      "name": "Slide push"
+    },
+    "sfx": "Climbing ticks rising in pitch, a bright chime on the top rung",
+    "music_intensity": 4
+  },
+  {
+    "id": 59,
+    "start": 174,
+    "end": 177,
+    "act": "5 The map",
+    "narration": "top level. In which you will be doing good research. Its ranking will also",
+    "headline": "Top level means real research.",
+    "layout": "microscope-spotlight",
+    "graphic": {
+      "left": "Spotlight cone from the top left onto the lab",
+      "centre": "Microscope icon (line, Signal) with a slide being examined; sparkles drift up",
+      "right": "Small panel RESEARCH with three bars filling in (Amber)"
+    },
+    "motion_in": "Lab icon fades in under the spotlight (Out); bars start filling",
+    "hold": "Microscope lens glints; bars fill to different heights; sparkles drift continuously",
+    "out": "Fade through Ink",
+    "transition_to_next": {
+      "id": 7,
+      "name": "Fade through ink"
+    },
+    "sfx": "Soft lab hum, glass click, gentle sparkle sounds",
+    "music_intensity": 4
+  },
+  {
+    "id": 60,
+    "start": 177,
+    "end": 180,
+    "act": "5 The map",
+    "narration": "be good. People go here to become researchers.",
+    "headline": "High ranking. Future researchers.",
+    "layout": "rank-bars-centre",
+    "graphic": {
+      "left": "Left: icon of an open book and flask (Amber) labelled RESEARCHERS",
+      "centre": "Five bars forming a rising ranking ladder, the tallest one in Signal with a #1 badge and an up arrow",
+      "right": "Right: label HIGH RANKING (Signal) with a small trophy icon"
+    },
+    "motion_in": "Bars rise one by one 4 frames apart (Out); badge pops with Snap",
+    "hold": "Up arrow climbs above the tallest bar; badge pulses; researcher icon bobs",
+    "out": "Iris closes on the tallest bar",
+    "transition_to_next": {
+      "id": 3,
+      "name": "Iris"
+    },
+    "sfx": "Rising bar ticks, a bright success chime on the #1 badge",
+    "music_intensity": 4
+  },
+  {
+    "id": 61,
+    "start": 180,
+    "end": 183,
+    "act": "5 The map",
+    "narration": "This level is applied sciences. It can be private. But",
+    "headline": "Applied sciences: this level.",
+    "layout": "rung-highlight-tags",
+    "graphic": {
+      "left": "Ladder with three rungs; the middle rung highlighted in Amber and labelled APPLIED SCIENCES",
+      "centre": "",
+      "right": "Two tags: PRIVATE (Mist, dimmed with a dashed outline) and PUBLIC (Signal, glowing), with a spotlight moving from PRIVATE to PUBLIC"
+    },
+    "motion_in": "Ladder draws in 10 frames; the Amber rung lights up (Out); tags slide in from the right",
+    "hold": "Spotlight sweeps from the dim PRIVATE tag to the PUBLIC tag at 1.2 s; the PUBLIC tag pulses",
+    "out": "Slide push to the left",
+    "transition_to_next": {
+      "id": 1,
+      "name": "Slide push"
+    },
+    "sfx": "Soft click on the rung, a gentle swell as the spotlight moves",
+    "music_intensity": 4
+  },
+  {
+    "id": 62,
+    "start": 183,
+    "end": 186,
+    "act": "5 The map",
+    "narration": "let's talk about the public ones. The degree of applied sciences. This level. They",
+    "headline": "The public applied sciences degree.",
+    "layout": "degree-scroll-badge",
+    "graphic": {
+      "left": "Rolled diploma scroll (Amber outline) unrolling from the left with a ribbon",
+      "centre": "",
+      "right": "Badge PUBLIC (Signal seal) stamped on the scroll and a tag APPLIED SCIENCES (Amber)"
+    },
+    "motion_in": "Scroll unrolls in 14 frames (Out); the seal drops on it with Snap at 0.6 s",
+    "hold": "Ribbon sways; seal glows; the scroll text lines write in one by one",
+    "out": "Four vertical bars wipe up",
+    "transition_to_next": {
+      "id": 6,
+      "name": "Bar reveal"
+    },
+    "sfx": "Parchment unroll, soft stamp thud",
+    "music_intensity": 4
+  },
+  {
+    "id": 63,
+    "start": 186,
+    "end": 189,
+    "act": "5 The map",
+    "narration": "will teach you how to do a job. You",
+    "headline": "They teach you the job.",
+    "layout": "toolbox-open",
+    "graphic": {
+      "left": "Wrench icon flying out of the box and landing on the left",
+      "centre": "Open toolbox (line, Signal) in the centre with the lid opening",
+      "right": "Laptop and gear icons flying out and landing on the right"
+    },
+    "motion_in": "Toolbox slides up from the bottom, lid opens (Snap) at 0.4 s",
+    "hold": "Tools rise out one by one 6 frames apart and hover with a gentle bob; gear rotates",
+    "out": "Iris closes on the toolbox",
+    "transition_to_next": {
+      "id": 3,
+      "name": "Iris"
+    },
+    "sfx": "Tool clinks, lid creak, soft whoosh for each tool",
+    "music_intensity": 4
+  },
+  {
+    "id": 64,
+    "start": 189,
+    "end": 192,
+    "act": "5 The map",
+    "narration": "will get those skills. You will get a job. Not that you will",
+    "headline": "Skills in. Job out.",
+    "layout": "skills-to-briefcase",
+    "graphic": {
+      "left": "Three skill chips (Amber) stacked on the left: PRACTICE, TOOLS, TEAMWORK",
+      "centre": "Arrows from the chips toward the briefcase",
+      "right": "Briefcase icon (Signal) that opens and shows a tick, with a small ghosted flask crossed out below it"
+    },
+    "motion_in": "Chips slide in from the left 4 frames apart (Out); briefcase pops in with Snap",
+    "hold": "Chips travel along the arrows into the briefcase; the lid opens, the tick draws; the flask fades with a cross",
+    "out": "Fade through Ink",
+    "transition_to_next": {
+      "id": 7,
+      "name": "Fade through ink"
+    },
+    "sfx": "Three soft clicks as chips enter, a success chime when the tick draws",
+    "music_intensity": 4
+  },
+  {
+    "id": 65,
+    "start": 192,
+    "end": 195,
+    "act": "5 The map",
+    "narration": "become a researcher. If you don't want to do that, you don't want to go there, there",
+    "headline": "Don't want research?",
+    "layout": "ghost-flask-question",
+    "graphic": {
+      "left": "Large ghosted flask icon (Mist outline, dashed) with a thin cross over it",
+      "centre": "",
+      "right": "Question text DON'T WANT TO GO THERE? (Amber) that types in, with a soft check mark underneath"
+    },
+    "motion_in": "Flask fades in from 60 % scale (Out); text types in word by word",
+    "hold": "Cross draws over the flask at 1 s; the flask gently fades; the check mark draws at 1.6 s",
+    "out": "Slide push to the left",
+    "transition_to_next": {
+      "id": 1,
+      "name": "Slide push"
+    },
+    "sfx": "Gentle falling tone as the cross draws, soft relief chime on the check",
+    "music_intensity": 3
+  },
+  {
+    "id": 66,
+    "start": 195,
+    "end": 198,
+    "act": "5 The map",
+    "narration": "is no problem. Forget the technical university. You go to the public",
+    "headline": "No problem. Skip the technical one.",
+    "layout": "card-swap-arrow",
+    "graphic": {
+      "left": "Card TECHNICAL (Mist outline) dimming with a diagonal strike",
+      "centre": "Curved arrow from the left card to the right card",
+      "right": "Card APPLIED SCIENCES (Signal outline) glowing, with a check and the words NO PROBLEM"
+    },
+    "motion_in": "Left card slides in from the left; the arrow draws in 12 frames; the right card slides in (Out)",
+    "hold": "Strike draws across TECHNICAL at 0.8 s while the right card glows and its check draws",
+    "out": "Four vertical bars wipe up",
+    "transition_to_next": {
+      "id": 6,
+      "name": "Bar reveal"
+    },
+    "sfx": "Soft whoosh as the arrow draws, a calm chime on the check",
+    "music_intensity": 3
+  },
+  {
+    "id": 67,
+    "start": 198,
+    "end": 201,
+    "act": "5 The map",
+    "narration": "universities of applied sciences. If you are going to Germany, then you don't have to spend. This",
+    "headline": "Public applied sciences: no spending.",
+    "layout": "wallet-shield-left-text-right",
+    "graphic": {
+      "left": "Wallet icon (line, Mist) with a shield (Signal) over it, closed; coins stay inside",
+      "centre": "",
+      "right": "Headline 'You don't have to spend' in two lines with 'spend' in Signal; below it a caption PUBLIC UNIVERSITY (Mist)"
+    },
+    "motion_in": "Wallet scales in with Snap; the shield slides over it; the text types in word by word",
+    "hold": "Shield pulses; a coin tries to leave the wallet and bounces back; caption fades in",
+    "out": "Iris closes on the wallet",
+    "transition_to_next": {
+      "id": 3,
+      "name": "Iris"
+    },
+    "sfx": "Wallet clasp click, shield chime, coin bounce",
+    "music_intensity": 4
+  },
+  {
+    "id": 68,
+    "start": 201,
+    "end": 204,
+    "act": "5 The map",
+    "narration": "is the first thing to keep in mind. We will see this for some other country. By",
+    "headline": "First thing to remember.",
+    "layout": "note-one-globe-later",
+    "graphic": {
+      "left": "Note card (Amber outline) with a big badge 1 (counter 0 to 1) and a pin at the top",
+      "centre": "",
+      "right": "Ghosted small globe (Line colour) in the corner with a tag LATER and a dashed arrow from the note"
+    },
+    "motion_in": "Note drops in on a pin with a swing (Snap); the counter ticks to 1",
+    "hold": "The note sways; a dashed arrow draws to the globe at 1.2 s; the globe tag fades in",
+    "out": "Fade through Ink",
+    "transition_to_next": {
+      "id": 7,
+      "name": "Fade through ink"
+    },
+    "sfx": "Paper pin, a soft chime for the 1, a distant whoosh for the globe",
+    "music_intensity": 3,
+    "counters": [
+      {
+        "from": 0,
+        "to": 1,
+        "unit": "first thing",
+        "display": "1"
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "start": 204,
+    "end": 207,
+    "act": "5 The map",
+    "narration": "the way, all public universities are good. There is no need to worry about jobs. You",
+    "headline": "All public universities are good.",
+    "layout": "check-grid",
+    "graphic": {
+      "left": "Grid of nine university icons (three by three) with Mist outlines",
+      "centre": "",
+      "right": "Each icon in turn gets a Signal check; at the end a banner NO JOB WORRY (Signal) slides in below"
+    },
+    "motion_in": "Icons pop in with a 2-frame stagger; the grid centres (Out)",
+    "hold": "Checks draw one per 5 frames in a wave, then all icons glow; the banner slides in at 1.8 s",
+    "out": "Slide push to the left",
+    "transition_to_next": {
+      "id": 1,
+      "name": "Slide push"
+    },
+    "sfx": "Nine rising ticks, a warm chime on the banner",
+    "music_intensity": 4
+  },
+  {
+    "id": 70,
+    "start": 207,
+    "end": 210,
+    "act": "5 The map",
+    "narration": "will pick a technical university. You will get the top ranked. You will get the top 3. It",
+    "headline": "Pick technical. Top ranked.",
+    "layout": "podium-top3-centre",
+    "graphic": {
+      "left": "Podium step 2 (Mist)",
+      "centre": "Podium step 1 (Signal), tallest, with a technical-university icon on top and a counter TOP 3 above",
+      "right": "Podium step 3 (Mist)"
+    },
+    "motion_in": "Podium steps rise from the ground in a 4-frame stagger (Out); counter runs 0 to 3",
+    "hold": "Counter lands on TOP 3 with a ring pulse; the icon bounces on the first step; confetti-style dots drift",
+    "out": "Iris closes on the first step",
+    "transition_to_next": {
+      "id": 3,
+      "name": "Iris"
+    },
+    "sfx": "Rising bar ticks, bright chime on TOP 3, soft confetti sparkle",
+    "music_intensity": 4,
+    "counters": [
+      {
+        "from": 0,
+        "to": 3,
+        "unit": "top ranked",
+        "display": "TOP 3"
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "start": 210,
+    "end": 213,
+    "act": "5 The map",
+    "narration": "is not necessary. Many of them are good universities. But keep researching which location",
+    "headline": "Many are good. Research location.",
+    "layout": "magnifier-over-pins",
+    "graphic": {
+      "left": "Row of four small university icons (Signal ticks) fading in one by one",
+      "centre": "Magnifier (Amber) sweeping across",
+      "right": "Map pin with a question mark that the magnifier settles on"
+    },
+    "motion_in": "Icons pop in 3 frames apart (Out); the magnifier slides in from the left",
+    "hold": "Magnifier sweeps over the icons then locks onto the pin; pin pulses Amber",
+    "out": "Four vertical bars wipe up",
+    "transition_to_next": {
+      "id": 6,
+      "name": "Bar reveal"
+    },
+    "sfx": "Soft ticks per icon, scanning whoosh, a lock-on click",
+    "music_intensity": 4
+  },
+  {
+    "id": 72,
+    "start": 213,
+    "end": 216,
+    "act": "6 Choose smart",
+    "narration": "you are going to. Germany is a very big country. If you go to",
+    "headline": "Germany is a big country.",
+    "layout": "germany-map-pins",
+    "graphic": {
+      "left": "Scale bar and compass tick (Mist) drawing in",
+      "centre": "Large simplified Germany outline (Line colour, Signal edge) scaling in from the middle",
+      "right": "Five city pins dropping across the map with ripples"
+    },
+    "motion_in": "Outline draws on in 14 frames (Out); pins drop 4 frames apart with Snap",
+    "hold": "Ripples expand from each pin; the map slowly zooms 4 %",
+    "out": "Slide push to the left",
+    "transition_to_next": {
+      "id": 1,
+      "name": "Slide push"
+    },
+    "sfx": "Pencil draw, five soft pin drops",
+    "music_intensity": 4
+  },
+  {
+    "id": 73,
+    "start": 216,
+    "end": 219,
+    "act": "6 Choose smart",
+    "narration": "a remote location, where there are no jobs or employers, you",
+    "headline": "Remote area. No employers.",
+    "layout": "remote-pin-empty",
+    "graphic": {
+      "left": "Lone pin (Alarm) far from a cluster of dim city dots",
+      "centre": "Dashed circle around the lone pin with the label REMOTE (Mist)",
+      "right": "Three empty briefcase outlines (Mist, dashed) that never fill"
+    },
+    "motion_in": "Dots appear; the lone pin drops with Snap (Out); briefcases fade in",
+    "hold": "Dashed circle pulses; briefcases flicker and stay empty; faint question marks drift",
+    "out": "Fade through Ink",
+    "transition_to_next": {
+      "id": 7,
+      "name": "Fade through ink"
+    },
+    "sfx": "Low drone, hollow knock for each empty briefcase",
+    "music_intensity": 5
+  },
+  {
+    "id": 74,
+    "start": 219,
+    "end": 222,
+    "act": "6 Choose smart",
+    "narration": "will feel the impact on hiring. You will get fewer jobs. You",
+    "headline": "Fewer jobs. Fewer interviews.",
+    "layout": "fewer-bars-down",
+    "graphic": {
+      "left": "Bar chart labelled JOBS with bars shrinking (Signal to Alarm)",
+      "centre": "Large down arrow (Alarm) between the charts",
+      "right": "Bar chart labelled INTERVIEWS with bars shrinking (Amber to Alarm)"
+    },
+    "motion_in": "Both charts grow in 10 frames (Out)",
+    "hold": "Bars shrink in a stagger; the arrow slides down and pulses; red tint rises on both",
+    "out": "Hazard wipe",
+    "transition_to_next": {
+      "id": 2,
+      "name": "Hazard wipe"
+    },
+    "sfx": "Descending tone as the bars drop, a dull thud on the arrow",
+    "music_intensity": 6
+  },
+  {
+    "id": 75,
+    "start": 222,
+    "end": 225,
+    "act": "6 Choose smart",
+    "narration": "will get fewer opportunities for interviews. There are also dual programs. You",
+    "headline": "There are dual programs.",
+    "layout": "split-study-work",
+    "graphic": {
+      "left": "Book icon (Signal) in the left half of a circle",
+      "centre": "Circle split by a vertical Amber line with a spinning join",
+      "right": "Briefcase icon (Amber) in the right half of the circle"
+    },
+    "motion_in": "Circle draws in 12 frames and snaps shut (Out)",
+    "hold": "Left half and right half rock into place; the join glows; tags STUDY and WORK appear",
+    "out": "Cut with flash",
+    "transition_to_next": {
+      "id": 4,
+      "name": "Cut with flash"
+    },
+    "sfx": "Two clicks that lock together, a bright chime on the join",
+    "music_intensity": 5
+  },
+  {
+    "id": 76,
+    "start": 225,
+    "end": 228,
+    "act": "6 Choose smart",
+    "narration": "can study and work part-time. This is also possible. If you want to know about this, you",
+    "headline": "Study and work part-time.",
+    "layout": "week-calendar-halves",
+    "graphic": {
+      "left": "Calendar week strip, Mon to Fri, with study blocks (Signal)",
+      "centre": "Brackets joining the days",
+      "right": "Work blocks (Amber) filling alternate halves of each day, with a PART-TIME tag"
+    },
+    "motion_in": "Strip slides up from the bottom (Out); days pop in 3 frames apart",
+    "hold": "Study and work blocks fill in alternation, day by day; the tag pulses; the Vinoth lower third holds for 3 s",
+    "out": "Counter morph",
+    "transition_to_next": {
+      "id": 8,
+      "name": "Counter morph"
+    },
+    "sfx": "Soft tick for each day, warm swell on the lower third",
+    "music_intensity": 5,
+    "lower_third": "Vinoth | Dual programs (blocks 76, 3 s, holds 3 s)"
+  },
+  {
+    "id": 77,
+    "start": 228,
+    "end": 231,
+    "act": "6 Choose smart",
+    "narration": "can reach out to me and my team. It is below. You",
+    "headline": "Reach out. Link below.",
+    "layout": "contact-card-arrow-down",
+    "graphic": {
+      "left": "Contact card (Signal outline) with a chat bubble and the label ME AND MY TEAM",
+      "centre": "",
+      "right": "Big down arrow (Amber) pointing to a link bar LINK BELOW"
+    },
+    "motion_in": "Card slides in from the left (Out); the chat bubble pops with Snap",
+    "hold": "Arrow bounces toward the link bar; the bar glows and a cursor taps it at 1.8 s",
+    "out": "Zoom through",
+    "transition_to_next": {
+      "id": 5,
+      "name": "Zoom through"
+    },
+    "sfx": "Bubble pop, a bounce on the arrow, a tap click",
+    "music_intensity": 5
+  },
+  {
+    "id": 78,
+    "start": 231,
+    "end": 234,
+    "act": "6 Choose smart",
+    "narration": "will get a link. If you want to study in Germany: Public university.",
+    "headline": "Study in Germany: choose public.",
+    "layout": "gate-public-check",
+    "graphic": {
+      "left": "Arch gate (Signal outline) opening with PUBLIC on the lintel",
+      "centre": "",
+      "right": "University icon behind the gate and a check that draws on the gate"
+    },
+    "motion_in": "Gate draws in; the doors swing open at 0.5 s (Snap)",
+    "hold": "Light spills through the doors; the check draws; icon rises into view",
+    "out": "Slide push to the left",
+    "transition_to_next": {
+      "id": 1,
+      "name": "Slide push"
+    },
+    "sfx": "Door creak, warm light swell, a success chime",
+    "music_intensity": 5
+  },
+  {
+    "id": 79,
+    "start": 234,
+    "end": 237,
+    "act": "6 Choose smart",
+    "narration": "Private university. There is no need to do it in private. Forget that point.",
+    "headline": "Private? Forget that point.",
+    "layout": "private-crossed-out",
+    "graphic": {
+      "left": "Card PRIVATE (Mist outline) shrinking and dimming",
+      "centre": "Big cross (Alarm) drawing across the card",
+      "right": "Small tag FORGET IT (Alarm) with a trash can that the card drops into"
+    },
+    "motion_in": "Card slides in from the left (Out); the cross draws at 0.8 s",
+    "hold": "Card shrinks and drops into the trash can; tag types in; the can lid closes",
+    "out": "Bar reveal",
+    "transition_to_next": {
+      "id": 6,
+      "name": "Bar reveal"
+    },
+    "sfx": "Dull thud for the cross, crumple and drop into the can",
+    "music_intensity": 5
+  },
+  {
+    "id": 80,
+    "start": 237,
+    "end": 240,
+    "act": "6 Choose smart",
+    "narration": "Applied sciences. Technical university. Dual program. You",
+    "headline": "Applied. Technical. Dual.",
+    "layout": "three-cards-row",
+    "graphic": {
+      "left": "Card APPLIED SCIENCES (Signal) rising with a tick",
+      "centre": "Card TECHNICAL UNIVERSITY (Signal) rising with a tick, with a counter 3 PATHS above",
+      "right": "Card DUAL PROGRAM (Signal) rising with a tick"
+    },
+    "motion_in": "Cards rise 5 frames apart with Snap (Out); counter ticks 0 to 3",
+    "hold": "Ticks draw one by one; a Signal bar underlines all three; the counter lands on 3",
+    "out": "Hazard wipe",
+    "transition_to_next": {
+      "id": 2,
+      "name": "Hazard wipe"
+    },
+    "sfx": "Three rising ticks, a confident chime on the counter",
+    "music_intensity": 5,
+    "counters": [
+      {
+        "from": 0,
+        "to": 3,
+        "unit": "paths",
+        "display": "3"
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "start": 240,
+    "end": 243,
+    "act": "6 Choose smart",
+    "narration": "will get all these details. You can see the link below. You can talk to my team in the description. Send",
+    "headline": "Details in the description.",
+    "layout": "description-box-team",
+    "graphic": {
+      "left": "Browser-style description box (Signal outline) with text lines writing in and a LINK row highlighted (Amber)",
+      "centre": "",
+      "right": "Three team avatar circles (Line colour, no faces, initials only) with a chat bubble TALK TO MY TEAM (Signal)"
+    },
+    "motion_in": "Box slides up from the bottom (Out); text lines write in; avatars pop in 3 frames apart",
+    "hold": "Link row glows; the chat bubble types in; the avatars bob in sequence",
+    "out": "Slide push to the left",
+    "transition_to_next": {
+      "id": 1,
+      "name": "Slide push"
+    },
+    "sfx": "Keyboard ticks, soft pop for each avatar, warm chime on the link",
+    "music_intensity": 4
+  },
+  {
+    "id": 82,
+    "start": 243,
+    "end": 246,
+    "act": "6 Choose smart",
+    "narration": "me your resume. I will tell you myself. I am not an admission consultant. Your",
+    "headline": "Send resume. Not a consultant.",
+    "layout": "resume-send-badge",
+    "graphic": {
+      "left": "Resume sheet (Signal outline) with lines and a photo-less header block, flying toward the right",
+      "centre": "Dashed path with a paper-plane icon",
+      "right": "Badge NOT AN ADMISSION CONSULTANT (Amber) stamped in a ring; a small hourglass with a cross, meaning time is not wasted"
+    },
+    "motion_in": "Sheet slides in from the left (Out); plane draws the path",
+    "hold": "Sheet flies along the path at 0.8 s; the stamp lands with Snap at 1.6 s; the hourglass is crossed out",
+    "out": "Bar reveal",
+    "transition_to_next": {
+      "id": 6,
+      "name": "Bar reveal"
+    },
+    "sfx": "Paper whoosh, stamp thud, a soft reassuring chime",
+    "music_intensity": 4
+  },
+  {
+    "id": 83,
+    "start": 246,
+    "end": 249,
+    "act": "7 New hurdles",
+    "narration": "time will not be wasted. The blocked account requirement in Germany has increased. You have to show",
+    "headline": "Blocked account: requirement increased.",
+    "layout": "vault-up-arrow",
+    "graphic": {
+      "left": "Vault door (line, Signal) with a keyhole, centred left",
+      "centre": "Up arrow (Alarm) rising beside the vault",
+      "right": "Label BLOCKED ACCOUNT (Amber) and a small tag INCREASED (Alarm)"
+    },
+    "motion_in": "Vault scales in with Snap (Out); the arrow grows upward",
+    "hold": "Vault wheel turns; the arrow rises and pulses; the tag slams in at 1.4 s",
+    "out": "Iris closes on the vault",
+    "transition_to_next": {
+      "id": 3,
+      "name": "Iris"
+    },
+    "sfx": "Heavy vault clunk, a rising tension tone, a hit on the tag",
+    "music_intensity": 6
+  },
+  {
+    "id": 84,
+    "start": 249,
+    "end": 252,
+    "act": "7 New hurdles",
+    "narration": "12,000 euros. Remember that. You get 992 euros",
+    "headline": "Show 12,000 euros. 992 monthly.",
+    "layout": "two-counters-split",
+    "graphic": {
+      "left": "Large counter 0 to 12,000 EUR (Amber) with the label SHOW",
+      "centre": "Thin vertical divider (Line colour)",
+      "right": "Large counter 0 to 992 EUR (Signal) with the label PER MONTH"
+    },
+    "motion_in": "Both counters start at 0 and run for 36 frames (Out)",
+    "hold": "Counters land with a ring pulse; the left counter glows; the divider draws",
+    "out": "Fade through Ink",
+    "transition_to_next": {
+      "id": 7,
+      "name": "Fade through ink"
+    },
+    "sfx": "Cash-register tick run, a hit on each landing",
+    "music_intensity": 6,
+    "counters": [
+      {
+        "from": 0,
+        "to": 12000,
+        "unit": "EUR",
+        "display": "12,000"
+      },
+      {
+        "from": 0,
+        "to": 992,
+        "unit": "EUR per month",
+        "display": "992"
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "start": 252,
+    "end": 255,
+    "act": "7 New hurdles",
+    "narration": "per month. You deposit it once. Why do they ask for it?",
+    "headline": "Deposit once. Why ask?",
+    "layout": "coin-drop-question",
+    "graphic": {
+      "left": "Piggy-bank-free coin slot box (line, Signal) with a single coin dropping in, labelled ONCE",
+      "centre": "",
+      "right": "Large question mark (Amber) with the words WHY ASK? typing next to it"
+    },
+    "motion_in": "Box slides in from the left (Out); the coin drops with Snap",
+    "hold": "Coin lands with a ring pulse; the question mark scales in and wobbles; the text types in",
+    "out": "Cut with flash",
+    "transition_to_next": {
+      "id": 4,
+      "name": "Cut with flash"
+    },
+    "sfx": "Coin drop, soft question-mark blip",
+    "music_intensity": 5
+  },
+  {
+    "id": 86,
+    "start": 255,
+    "end": 258,
+    "act": "7 New hurdles",
+    "narration": "To cover your expenses. Germany does not want people who do not",
+    "headline": "Germany wants spenders.",
+    "layout": "expense-ticks",
+    "graphic": {
+      "left": "Receipt strip (Mist outline) unrolling with three lines RENT, FOOD, TRANSPORT",
+      "centre": "",
+      "right": "Germany flag-free map pin (Signal) with a wallet icon and a green tick for spending, and a faint cross on a dormant empty wallet"
+    },
+    "motion_in": "Receipt unrolls in 14 frames (Out); the pin drops in",
+    "hold": "Ticks draw down the receipt one by one; the active wallet pulses; the empty wallet fades with a cross",
+    "out": "Counter morph",
+    "transition_to_next": {
+      "id": 8,
+      "name": "Counter morph"
+    },
+    "sfx": "Paper tear, three ticks, a calm chime",
+    "music_intensity": 4
+  },
+  {
+    "id": 87,
+    "start": 258,
+    "end": 261,
+    "act": "7 New hurdles",
+    "narration": "spend at all. They have put in the requirement. Rent is very expensive",
+    "headline": "Rent is very expensive.",
+    "layout": "rent-tag-house",
+    "graphic": {
+      "left": "House icon (line, Mist) with a price tag swinging from its door",
+      "centre": "",
+      "right": "Big up arrow (Alarm) with a EUR sign badge and a thin bar chart climbing"
+    },
+    "motion_in": "House scales in (Out); the tag swings in with Snap",
+    "hold": "Bars climb and the badge pulses; the price tag number flickers upward",
+    "out": "Zoom through",
+    "transition_to_next": {
+      "id": 5,
+      "name": "Zoom through"
+    },
+    "sfx": "Wooden knock, rising tick sounds on the bars",
+    "music_intensity": 6
+  },
+  {
+    "id": 88,
+    "start": 261,
+    "end": 264,
+    "act": "7 New hurdles",
+    "narration": "in Germany. Especially if you go to a good place. If you go to Berlin, Berlin. You",
+    "headline": "Berlin: even higher rent.",
+    "layout": "berlin-pin-rent-bars",
+    "graphic": {
+      "left": "Berlin pin (Amber) with the label BERLIN on a simple map shape",
+      "centre": "",
+      "right": "Three bars rising: OTHER CITY (Mist, short), GOOD AREA (Amber), BERLIN (Alarm, tallest)"
+    },
+    "motion_in": "Map shape draws in and the pin drops (Out); the bars rise 5 frames apart",
+    "hold": "The Berlin bar overshoots and settles; the label pulses; a red glow rises",
+    "out": "Slide push to the left",
+    "transition_to_next": {
+      "id": 1,
+      "name": "Slide push"
+    },
+    "sfx": "Pin drop, three rising bar thuds, a low alarm swell",
+    "music_intensity": 6
+  },
+  {
+    "id": 89,
+    "start": 264,
+    "end": 267,
+    "act": "7 New hurdles",
+    "narration": "will not get the first place you see. The rent at which",
+    "headline": "Not the first place you see.",
+    "layout": "listings-slip-away",
+    "graphic": {
+      "left": "Stack of three apartment listing cards (Line colour), the top card sliding away",
+      "centre": "Hand-free cursor arrow (Amber) chasing it",
+      "right": "Card with a SOLD tag (Alarm) stamped across the top card and a LATE label"
+    },
+    "motion_in": "Cards slide in as a stack (Out); the cursor enters",
+    "hold": "The first card slips off to the right; the cursor misses it; the SOLD tag stamps; the next card slides up",
+    "out": "Hazard wipe",
+    "transition_to_next": {
+      "id": 2,
+      "name": "Hazard wipe"
+    },
+    "sfx": "Card slide, stamp thud, a soft miss tone",
+    "music_intensity": 5
+  },
+  {
+    "id": 90,
+    "start": 267,
+    "end": 270,
+    "act": "7 New hurdles",
+    "narration": "it is advertised, you have to pay a super high rent, because you did not get it.",
+    "headline": "Advertised rent. Higher in practice.",
+    "layout": "price-tag-markup",
+    "graphic": {
+      "left": "Price tag A labelled ADVERTISED (Mist) with a flat number bar",
+      "centre": "Big arrow between the tags",
+      "right": "Price tag B labelled YOU PAY (Alarm) larger and glowing, with a rising bar"
+    },
+    "motion_in": "Tag A swings in (Out); the arrow draws",
+    "hold": "Tag B grows from tag A with Snap; its bar rises; a red pulse",
+    "out": "Bar reveal",
+    "transition_to_next": {
+      "id": 6,
+      "name": "Bar reveal"
+    },
+    "sfx": "Tag rustle, rising whoosh, a thud on the larger tag",
+    "music_intensity": 6
+  },
+  {
+    "id": 91,
+    "start": 270,
+    "end": 273,
+    "act": "7 New hurdles",
+    "narration": "But Germany needs quality applicants. They have put in the requirement",
+    "headline": "Germany wants quality applicants.",
+    "layout": "sieve-dots-filter",
+    "graphic": {
+      "left": "Crowd of small dots (Mist) falling from the top left",
+      "centre": "Wide sieve bar (Signal outline) in the centre that lets only Signal dots through",
+      "right": "Few Signal dots collected in a tray on the right with a small tick"
+    },
+    "motion_in": "Sieve slides in from the left (Out); dots start falling",
+    "hold": "Dots drop; Mist dots bounce off the sieve and fade; Signal dots pass into the tray; tick draws",
+    "out": "Slide push to the left",
+    "transition_to_next": {
+      "id": 1,
+      "name": "Slide push"
+    },
+    "sfx": "Soft patter of dots, a clean chime for each pass",
+    "music_intensity": 5
+  },
+  {
+    "id": 92,
+    "start": 273,
+    "end": 276,
+    "act": "7 New hurdles",
+    "narration": "for a blocked account. You will pay a larger amount. Secondly, they have done this. You",
+    "headline": "Bigger deposit. Plus a second rule.",
+    "layout": "stack-grows-second-rule",
+    "graphic": {
+      "left": "Stack of coins (Amber) growing taller, with the label LARGER (Amber)",
+      "centre": "Plus sign (Mist) turning in the middle",
+      "right": "Rule card 2 (Signal outline) sliding in with a lock icon and the label SECOND RULE"
+    },
+    "motion_in": "Coin stack builds up coin by coin (Out); the plus spins in",
+    "hold": "Stack overshoots and settles; the rule card slides in at 1.0 s; the lock clicks shut",
+    "out": "Iris closes on the card",
+    "transition_to_next": {
+      "id": 3,
+      "name": "Iris"
+    },
+    "sfx": "Coin clinks rising in pitch, a lock click",
+    "music_intensity": 6
+  },
+  {
+    "id": 93,
+    "start": 276,
+    "end": 279,
+    "act": "7 New hurdles",
+    "narration": "have to give your test. You do not have to give the Demat. Or you",
+    "headline": "Test required to apply.",
+    "layout": "exam-sheet-gate",
+    "graphic": {
+      "left": "Exam sheet (Signal outline) with lines and a pencil, ticks drawing down it",
+      "centre": "",
+      "right": "Closed door (Alarm outline) with a padlock and the tag NO TEST, NO APPLICATION (Alarm); the sheet slides to unlock it"
+    },
+    "motion_in": "Sheet slides in (Out); the door appears on the right",
+    "hold": "Ticks draw down the sheet; the sheet slides to the door and the padlock opens; the door glows Signal",
+    "out": "Fade through Ink",
+    "transition_to_next": {
+      "id": 7,
+      "name": "Fade through ink"
+    },
+    "sfx": "Pencil scratch, lock thud, an unlock chime",
+    "music_intensity": 5
+  },
+  {
+    "id": 94,
+    "start": 279,
+    "end": 282,
+    "act": "7 New hurdles",
+    "narration": "will not be able to apply. Along with it, they have put in the APS verification. We do not",
+    "headline": "Plus APS verification.",
+    "layout": "aps-stamp-check",
+    "graphic": {
+      "left": "Stack of three documents (Line colour) with ticks",
+      "centre": "Large APS stamp (Amber ring) coming down on the stack",
+      "right": "Badge VERIFIED (Signal) with a small magnifier scanning a line"
+    },
+    "motion_in": "Documents fan in (Out); the stamp is lifted above",
+    "hold": "Stamp slams down with a ring pulse at 0.9 s; the magnifier scans; VERIFIED fades in",
+    "out": "Hazard wipe",
+    "transition_to_next": {
+      "id": 2,
+      "name": "Hazard wipe"
+    },
+    "sfx": "Paper shuffle, stamp thud, scanning blip",
+    "music_intensity": 6
+  },
+  {
+    "id": 95,
+    "start": 282,
+    "end": 285,
+    "act": "7 New hurdles",
+    "narration": "want a fake consultancy scam like in Canada. We",
+    "headline": "No fake consultancy scams.",
+    "layout": "scam-shield-block",
+    "graphic": {
+      "left": "Fake consultancy card (Alarm outline) with a dollar sign and a warning triangle",
+      "centre": "Shield (Signal) sliding across to block it",
+      "right": "Cross over the card and the label CHECKED DOCUMENTS (Signal)"
+    },
+    "motion_in": "Card slides in from the left (Out); the shield slides in from the right",
+    "hold": "Shield hits the card with Snap; the cross draws; the card shatters into pieces; the label types in",
+    "out": "Cut with flash",
+    "transition_to_next": {
+      "id": 4,
+      "name": "Cut with flash"
+    },
+    "sfx": "Warning blip, shield clang, glass crack",
+    "music_intensity": 6
+  },
+  {
+    "id": 96,
+    "start": 285,
+    "end": 288,
+    "act": "7 New hurdles",
+    "narration": "will verify the documents. You have become a roadblock. You have become a bottleneck. You",
+    "headline": "Roadblock. Bottleneck.",
+    "layout": "roadblock-lanes",
+    "graphic": {
+      "left": "Four wide lanes (Line colour) with small cars as dots in Mist",
+      "centre": "Barrier (Alarm, hazard stripes) across the road with a narrow gap",
+      "right": "One narrow lane after the barrier where dots queue up"
+    },
+    "motion_in": "Lanes draw in perspective (Out); dots start moving",
+    "hold": "Dots bunch at the barrier and squeeze through the gap one by one; the barrier flashes Alarm",
+    "out": "Counter morph",
+    "transition_to_next": {
+      "id": 8,
+      "name": "Counter morph"
+    },
+    "sfx": "Engine hum, a brake squeal, a heavy thud on the barrier",
+    "music_intensity": 7
+  },
+  {
+    "id": 97,
+    "start": 288,
+    "end": 291,
+    "act": "7 New hurdles",
+    "narration": "have to go to Germany. You will still go to Germany. But you will have to do all this. It",
+    "headline": "Still going. More steps.",
+    "layout": "path-steps-flag",
+    "graphic": {
+      "left": "Traveller dot (Signal) starting on the left",
+      "centre": "Winding path with four step markers: TEST, APS, ACCOUNT, APPLY (Amber)",
+      "right": "Pin flag (Signal) at the end labelled GERMANY"
+    },
+    "motion_in": "Path draws in 14 frames (Out); markers pop 4 frames apart",
+    "hold": "The traveller dot walks the path, ticking each step; the flag waves at the end",
+    "out": "Zoom through",
+    "transition_to_next": {
+      "id": 5,
+      "name": "Zoom through"
+    },
+    "sfx": "Footsteps, four ticks, a hopeful swell at the flag",
+    "music_intensity": 5
+  },
+  {
+    "id": 98,
+    "start": 291,
+    "end": 294,
+    "act": "8 Resolve",
+    "narration": "was not like this before. It was a simple process. If you want to know",
+    "headline": "It was not like this before.",
+    "layout": "before-after-split",
+    "graphic": {
+      "left": "Left half BEFORE (Signal): a single straight line with one tick, and a light bulb",
+      "centre": "Divider sliding open",
+      "right": "Right half NOW (Amber): a winding path of four steps"
+    },
+    "motion_in": "Left half slides in then the divider slides right (Out)",
+    "hold": "Divider sweeps; the straight line contrasts with the winding path; labels fade in",
+    "out": "Slide push to the left",
+    "transition_to_next": {
+      "id": 1,
+      "name": "Slide push"
+    },
+    "sfx": "Soft record rewind whoosh, a calm tone shift",
+    "music_intensity": 4
+  },
+  {
+    "id": 99,
+    "start": 294,
+    "end": 297,
+    "act": "8 Resolve",
+    "narration": "the application process, how to do it, how not to do it, how",
+    "headline": "How to apply. How not to.",
+    "layout": "do-dont-columns",
+    "graphic": {
+      "left": "Column HOW TO (Signal) with three ticked lines",
+      "centre": "Slim divider drawing down",
+      "right": "Column HOW NOT TO (Alarm) with three crossed lines"
+    },
+    "motion_in": "Columns slide up from the bottom (Out)",
+    "hold": "Lines write in; ticks and crosses draw alternately",
+    "out": "Iris closes on the divider",
+    "transition_to_next": {
+      "id": 3,
+      "name": "Iris"
+    },
+    "sfx": "Soft writing ticks, a tick chime and a low thud for the crosses",
+    "music_intensity": 4
+  },
+  {
+    "id": 100,
+    "start": 297,
+    "end": 300,
+    "act": "8 Resolve",
+    "narration": "to get into a top university, how to get a good admission, you",
+    "headline": "Get into a top university.",
+    "layout": "stairs-to-top-university",
+    "graphic": {
+      "left": "Staircase of five steps (Signal outline) rising from the left",
+      "centre": "Dot (Amber) climbing the steps",
+      "right": "Top university building (Signal) glowing on the top step with a ranking badge TOP"
+    },
+    "motion_in": "Steps build one by one 4 frames apart (Out)",
+    "hold": "The dot climbs, step by step; the building lights up and the badge pops with Snap",
+    "out": "Hazard wipe",
+    "transition_to_next": {
+      "id": 2,
+      "name": "Hazard wipe"
+    },
+    "sfx": "Rising step ticks, a bright chime at the top",
+    "music_intensity": 6
+  },
+  {
+    "id": 101,
+    "start": 300,
+    "end": 303,
+    "act": "8 Resolve",
+    "narration": "can get an admission. You can get a guarantee. Almost the same way. You",
+    "headline": "You can get admission.",
+    "layout": "admission-letter-seal",
+    "graphic": {
+      "left": "Letter envelope (Signal outline) opening",
+      "centre": "Letter sliding up out of the envelope with a ADMISSION title bar and text lines",
+      "right": "Seal (Signal) pressed on the letter with a tick, plus a small star badge"
+    },
+    "motion_in": "Envelope slides up from the bottom (Out); flap opens at 0.4 s",
+    "hold": "Letter rises, lines write in, the seal presses with Snap and the tick draws; the star glints",
+    "out": "Slide push to the left",
+    "transition_to_next": {
+      "id": 1,
+      "name": "Slide push"
+    },
+    "sfx": "Envelope rustle, seal press, a warm success chime",
+    "music_intensity": 6
+  },
+  {
+    "id": 102,
+    "start": 303,
+    "end": 306,
+    "act": "8 Resolve",
+    "narration": "can get a 95% success rate. You can reach out to me. There is a link in the description. And you",
+    "headline": "95% success rate. Reach out.",
+    "layout": "ring-95-gauge",
+    "graphic": {
+      "left": "Large ring gauge (Signal) filling to 95 %",
+      "centre": "Counter 0 to 95 % inside the ring",
+      "right": "Pill LINK IN THE DESCRIPTION (Amber) with a small down arrow"
+    },
+    "motion_in": "Ring draws in 10 frames (Out); the counter starts at 0",
+    "hold": "Ring fills to 95 % in 36 frames with the counter; the ring pulses on landing; the pill slides in at 1.8 s",
+    "out": "Four vertical bars wipe up",
+    "transition_to_next": {
+      "id": 6,
+      "name": "Bar reveal"
+    },
+    "sfx": "Rising tick run, a bright chime on 95, a soft tap on the pill",
+    "music_intensity": 6,
+    "counters": [
+      {
+        "from": 0,
+        "to": 95,
+        "unit": "% success",
+        "display": "95%"
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "start": 306,
+    "end": 309,
+    "act": "8 Resolve",
+    "narration": "can find me on Instagram as well. Follow me over there. I send a lot of",
+    "headline": "Find me on Instagram.",
+    "layout": "social-follow-card",
+    "graphic": {
+      "left": "Camera-outline icon (Amber rounded square with a lens and a dot) in a gradient-free square",
+      "centre": "Follow button FOLLOW (Signal) with a cursor tap",
+      "right": "Small heart and plus icons floating up"
+    },
+    "motion_in": "Card scales in with Snap (Out); the follow button slides under it",
+    "hold": "Cursor taps FOLLOW at 1.2 s, the button turns to FOLLOWING (Signal tick); hearts float; the Vinoth lower third holds for 3 s",
+    "out": "Iris closes on the card",
+    "transition_to_next": {
+      "id": 3,
+      "name": "Iris"
+    },
+    "sfx": "Pop, a tap click, a soft heart sparkle",
+    "music_intensity": 5,
+    "lower_third": "Vinoth | Follow on Instagram (blocks 103, 3 s, holds 3 s)"
+  },
+  {
+    "id": 104,
+    "start": 309,
+    "end": 312,
+    "act": "8 Resolve",
+    "narration": "cheat codes for universities. I send everything. Thank you so much for watching this one. If",
+    "headline": "Cheat codes for universities.",
+    "layout": "code-cards-stream",
+    "graphic": {
+      "left": "Stream of small code cards (Panel with a monospace line and a key icon) sliding in from the left",
+      "centre": "Central key icon (Amber) unlocking a padlock",
+      "right": "Mini university icon (Signal) lighting up after each unlock"
+    },
+    "motion_in": "Cards slide in 4 frames apart (Out)",
+    "hold": "Cards stream across; the padlock opens at 1.0 s; the university icon lights up with a ring pulse",
+    "out": "Fade through Ink",
+    "transition_to_next": {
+      "id": 7,
+      "name": "Fade through ink"
+    },
+    "sfx": "Quick key tick for each card, a lock click, a warm chime",
+    "music_intensity": 5
+  },
+  {
+    "id": 105,
+    "start": 312,
+    "end": 315,
+    "act": "8 Resolve",
+    "narration": "you liked the video, comment below. Comment \"Germany\" so I'll know that",
+    "headline": "Comment \"Germany\".",
+    "layout": "comment-bubble-typing",
+    "graphic": {
+      "left": "Comment box (Signal outline) with a blinking cursor and an avatar circle without a face",
+      "centre": "The word Germany typing into the comment box",
+      "right": "Post button (Amber) that is tapped, a floating bubble with a tick above it"
+    },
+    "motion_in": "Box slides up from the bottom (Out); the cursor blinks",
+    "hold": "Germany types in letter by letter; the cursor taps Post at 1.8 s; the bubble pops with a tick",
+    "out": "Cut with flash",
+    "transition_to_next": {
+      "id": 4,
+      "name": "Cut with flash"
+    },
+    "sfx": "Keyboard ticks, a tap click, a pop",
+    "music_intensity": 4
+  },
+  {
+    "id": 106,
+    "start": 315,
+    "end": 318,
+    "act": "8 Resolve",
+    "narration": "you have seen it. I am very thankful. And I would love to see you guys again. So",
+    "headline": "Thank you for watching.",
+    "layout": "thanks-heart-ring",
+    "graphic": {
+      "left": "Soft dashed ring (Line colour) rotating slowly",
+      "centre": "Large heart (Alarm outline, softly glowing) scaling in the centre",
+      "right": "Small words THANK YOU (Mist) fading in below, and tiny sparkles drifting up"
+    },
+    "motion_in": "Ring draws in (Out); heart pops with Snap",
+    "hold": "Heart beats gently twice; sparkles drift; the words fade in",
+    "out": "Counter morph",
+    "transition_to_next": {
+      "id": 8,
+      "name": "Counter morph"
+    },
+    "sfx": "Soft heartbeat, warm pad swell",
+    "music_intensity": 3
+  },
+  {
+    "id": 107,
+    "start": 318,
+    "end": 321,
+    "act": "8 Resolve",
+    "narration": "if you subscribe, I hope to be on your feed again sometime. Goodbye",
+    "headline": "Subscribe. See you again.",
+    "layout": "subscribe-bell-button",
+    "graphic": {
+      "left": "Subscribe button (Alarm fill, text SUBSCRIBE) sliding in from the left",
+      "centre": "Cursor tapping the button, which turns to SUBSCRIBED (Mist)",
+      "right": "Bell icon (Amber) ringing with small motion lines"
+    },
+    "motion_in": "Button slides in with Snap (Out)",
+    "hold": "Cursor taps at 1.0 s; the button changes to SUBSCRIBED; the bell rings with a swing",
+    "out": "Zoom through",
+    "transition_to_next": {
+      "id": 5,
+      "name": "Zoom through"
+    },
+    "sfx": "Tap click, a bell ding, a soft swell",
+    "music_intensity": 4
+  },
+  {
+    "id": 108,
+    "start": 321,
+    "end": 324,
+    "act": "8 Resolve",
+    "narration": "and take care. See you. All the best for your Germany applications.",
+    "headline": "All the best for Germany.",
+    "layout": "luck-plane-flag",
+    "graphic": {
+      "left": "Paper plane (Signal outline) starting low on the left with a dotted trail",
+      "centre": "Curved flight path rising across the frame",
+      "right": "Pin flag (Amber) labelled GERMANY with a sparkle and a thumbs-up-free tick"
+    },
+    "motion_in": "Plane flies in along the path (Out)",
+    "hold": "The plane glides along the path leaving a dotted trail; the flag waves; a tick draws; sparkles at 2.0 s",
+    "out": "Slide push to the left",
+    "transition_to_next": {
+      "id": 1,
+      "name": "Slide push"
+    },
+    "sfx": "Gentle whoosh, a hopeful chime, a sparkle",
+    "music_intensity": 5
+  },
+  {
+    "id": 109,
+    "start": 324,
+    "end": 327,
+    "act": "9 End card",
+    "narration": "",
+    "headline": "Vinoth",
+    "layout": "endcard",
+    "graphic": {
+      "left": "Dashed ring pulsing behind the name (6 s loop)",
+      "centre": "Vinoth in Space Grotesk 150 px with an Amber dot before it; under it, the tagline in Mist",
+      "right": "(cards arrive in block 110)"
+    },
+    "motion_in": "Name arrives with Out in 18 frames",
+    "hold": "Holds still",
+    "out": "(continuous)",
+    "transition_to_next": {
+      "id": 0,
+      "name": "None (continuous end card)"
+    },
+    "sfx": "Light shimmer on each card reveal; music swells then fades to silence on the last frame",
+    "music_intensity": 3
+  },
+  {
+    "id": 110,
+    "start": 327,
+    "end": 330,
+    "act": "9 End card",
+    "narration": "",
+    "headline": "",
+    "layout": "endcard",
+    "graphic": {
+      "left": "Dashed ring pulsing behind the name (6 s loop)",
+      "centre": "Continuation of the same end card (continuous, absolute frame = (id-109)*90 + local frame)",
+      "right": "Three Panel cards in a row: Subscribe, Comment \"Germany\", Link in the description"
+    },
+    "motion_in": "(continuous)",
+    "hold": "Holds still; cards staggered in 4 frames apart in block 110",
+    "out": "(continuous)",
+    "transition_to_next": {
+      "id": 0,
+      "name": "None (continuous end card)"
+    },
+    "sfx": "Light shimmer on each card reveal; music swells then fades to silence on the last frame",
+    "music_intensity": 3
+  },
+  {
+    "id": 111,
+    "start": 330,
+    "end": 333,
+    "act": "9 End card",
+    "narration": "",
+    "headline": "",
+    "layout": "endcard",
+    "graphic": {
+      "left": "Dashed ring pulsing behind the name (6 s loop)",
+      "centre": "Continuation of the same end card (continuous, absolute frame = (id-109)*90 + local frame)",
+      "right": "Three Panel cards in a row: Subscribe, Comment \"Germany\", Link in the description"
+    },
+    "motion_in": "(continuous)",
+    "hold": "Holds still",
+    "out": "(continuous)",
+    "transition_to_next": {
+      "id": 0,
+      "name": "None (continuous end card)"
+    },
+    "sfx": "Music tail fades out",
+    "music_intensity": 3
+  },
+  {
+    "id": 112,
+    "start": 333,
+    "end": 336,
+    "act": "9 End card",
+    "narration": "",
+    "headline": "",
+    "layout": "endcard",
+    "graphic": {
+      "left": "Dashed ring pulsing behind the name (6 s loop)",
+      "centre": "Continuation of the same end card (continuous, absolute frame = (id-109)*90 + local frame)",
+      "right": "Three Panel cards in a row: Subscribe, Comment \"Germany\", Link in the description"
+    },
+    "motion_in": "(continuous)",
+    "hold": "Holds still",
+    "out": "(continuous)",
+    "transition_to_next": {
+      "id": 0,
+      "name": "None (continuous end card)"
+    },
+    "sfx": "Music tail fades out",
+    "music_intensity": 3
+  },
+  {
+    "id": 113,
+    "start": 336,
+    "end": 339,
+    "act": "9 End card",
+    "narration": "",
+    "headline": "",
+    "layout": "endcard",
+    "graphic": {
+      "left": "Dashed ring pulsing behind the name (6 s loop)",
+      "centre": "Continuation of the same end card (continuous, absolute frame = (id-109)*90 + local frame)",
+      "right": "Three Panel cards in a row: Subscribe, Comment \"Germany\", Link in the description"
+    },
+    "motion_in": "(continuous)",
+    "hold": "Holds still",
+    "out": "(continuous)",
+    "transition_to_next": {
+      "id": 0,
+      "name": "None (continuous end card)"
+    },
+    "sfx": "Music tail fades out",
+    "music_intensity": 3
+  },
+  {
+    "id": 114,
+    "start": 339,
+    "end": 340.915374,
+    "act": "9 End card",
+    "narration": "",
+    "headline": "",
+    "layout": "endcard",
+    "graphic": {
+      "left": "Dashed ring pulsing behind the name (6 s loop)",
+      "centre": "Continuation of the same end card (continuous, absolute frame = (id-109)*90 + local frame)",
+      "right": "Three Panel cards in a row: Subscribe, Comment \"Germany\", Link in the description"
+    },
+    "motion_in": "(continuous)",
+    "hold": "Holds still",
+    "out": "Final 15 frames fade to Ink",
+    "transition_to_next": {
+      "id": 1,
+      "name": "Slide push"
+    },
+    "sfx": "Music tail fades out",
+    "music_intensity": 1
+  }
+]

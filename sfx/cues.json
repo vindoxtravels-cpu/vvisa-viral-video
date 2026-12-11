@@ -1,0 +1,2565 @@
+[
+ {
+  "t": 0.35,
+  "name": "sub_hit",
+  "scene": 1,
+  "text": "Low sub-hit on 18"
+ },
+ {
+  "t": 1.25,
+  "name": "clock",
+  "scene": 1,
+  "text": "clock tick each second"
+ },
+ {
+  "t": 2.62,
+  "name": "whoosh",
+  "scene": 1,
+  "text": "transition 5",
+  "quiet": true
+ },
+ {
+  "t": 3.3,
+  "name": "rustle",
+  "scene": 2,
+  "text": "Soft paper rustle at the document"
+ },
+ {
+  "t": 4.25,
+  "name": "tick",
+  "scene": 2,
+  "text": "quiet tick per mark"
+ },
+ {
+  "t": 4.45,
+  "name": "tick",
+  "scene": 2,
+  "text": "quiet tick per mark"
+ },
+ {
+  "t": 4.65,
+  "name": "tick",
+  "scene": 2,
+  "text": "quiet tick per mark"
+ },
+ {
+  "t": 5.62,
+  "name": "whoosh",
+  "scene": 2,
+  "text": "transition 1",
+  "quiet": true
+ },
+ {
+  "t": 7.3,
+  "name": "success",
+  "scene": 3,
+  "text": "Soft success chime at the card"
+ },
+ {
+  "t": 8.55,
+  "name": "whoosh",
+  "scene": 3,
+  "text": "whoosh at the exit"
+ },
+ {
+  "t": 8.62,
+  "name": "swipe",
+  "scene": 3,
+  "text": "transition 2",
+  "quiet": true
+ },
+ {
+  "t": 11.5,
+  "name": "riser",
+  "scene": 4,
+  "text": "Low rising tone"
+ },
+ {
+  "t": 10.25,
+  "name": "pop",
+  "scene": 4,
+  "text": "short pops on each icon"
+ },
+ {
+  "t": 10.45,
+  "name": "pop",
+  "scene": 4,
+  "text": "short pops on each icon"
+ },
+ {
+  "t": 10.65,
+  "name": "pop",
+  "scene": 4,
+  "text": "short pops on each icon"
+ },
+ {
+  "t": 11.62,
+  "name": "swipe",
+  "scene": 4,
+  "text": "transition 6",
+  "quiet": true
+ },
+ {
+  "t": 12.3,
+  "name": "lock_click",
+  "scene": 5,
+  "text": "Lock click on the second beat"
+ },
+ {
+  "t": 13.25,
+  "name": "whoosh",
+  "scene": 5,
+  "text": "low whoosh"
+ },
+ {
+  "t": 14.62,
+  "name": "pop",
+  "scene": 5,
+  "text": "transition 3",
+  "quiet": true
+ },
+ {
+  "t": 15.3,
+  "name": "pop",
+  "scene": 6,
+  "text": "Four soft pops"
+ },
+ {
+  "t": 15.5,
+  "name": "pop",
+  "scene": 6,
+  "text": "Four soft pops"
+ },
+ {
+  "t": 15.7,
+  "name": "pop",
+  "scene": 6,
+  "text": "Four soft pops"
+ },
+ {
+  "t": 15.9,
+  "name": "pop",
+  "scene": 6,
+  "text": "Four soft pops"
+ },
+ {
+  "t": 17.62,
+  "name": "whoosh",
+  "scene": 6,
+  "text": "transition 5",
+  "quiet": true
+ },
+ {
+  "t": 18.3,
+  "name": "clock",
+  "scene": 7,
+  "text": "Ticking fills"
+ },
+ {
+  "t": 19.25,
+  "name": "thud",
+  "scene": 7,
+  "text": "thud"
+ },
+ {
+  "t": 20.62,
+  "name": "whoosh",
+  "scene": 7,
+  "text": "transition 1",
+  "quiet": true
+ },
+ {
+  "t": 21.3,
+  "name": "engine",
+  "scene": 8,
+  "text": "Scooter-style whir under the route"
+ },
+ {
+  "t": 22.25,
+  "name": "blip",
+  "scene": 8,
+  "text": "soft ping at the pin"
+ },
+ {
+  "t": 23.62,
+  "name": "swipe",
+  "scene": 8,
+  "text": "transition 2",
+  "quiet": true
+ },
+ {
+  "t": 24.3,
+  "name": "drone_hit",
+  "scene": 9,
+  "text": "Low drone"
+ },
+ {
+  "t": 26.5,
+  "name": "riser",
+  "scene": 9,
+  "text": "rising tension"
+ },
+ {
+  "t": 25.567,
+  "name": "tick",
+  "scene": 9,
+  "text": "tick"
+ },
+ {
+  "t": 27.3,
+  "name": "whoosh",
+  "scene": 10,
+  "text": "Plane flyby"
+ },
+ {
+  "t": 27.933,
+  "name": "buzz",
+  "scene": 10,
+  "text": "a quiet falling tone"
+ },
+ {
+  "t": 29.55,
+  "name": "sub_hit",
+  "scene": 10,
+  "text": "sub-hit on dissolve"
+ },
+ {
+  "t": 29.62,
+  "name": "tick",
+  "scene": 10,
+  "text": "transition 8",
+  "quiet": true
+ },
+ {
+  "t": 30.3,
+  "name": "lock_click",
+  "scene": 11,
+  "text": "Soft click per row"
+ },
+ {
+  "t": 30.5,
+  "name": "lock_click",
+  "scene": 11,
+  "text": "Soft click per row"
+ },
+ {
+  "t": 30.7,
+  "name": "lock_click",
+  "scene": 11,
+  "text": "Soft click per row"
+ },
+ {
+  "t": 31.25,
+  "name": "whoosh",
+  "scene": 11,
+  "text": "steady beat enters"
+ },
+ {
+  "t": 32.62,
+  "name": "whoosh",
+  "scene": 11,
+  "text": "transition 1",
+  "quiet": true
+ },
+ {
+  "t": 33.3,
+  "name": "clock",
+  "scene": 12,
+  "text": "Tick-tock rhythm that speeds up"
+ },
+ {
+  "t": 34.25,
+  "name": "chime",
+  "scene": 12,
+  "text": "chime at 220"
+ },
+ {
+  "t": 35.62,
+  "name": "swipe",
+  "scene": 12,
+  "text": "transition 6",
+  "quiet": true
+ },
+ {
+  "t": 36.3,
+  "name": "tick",
+  "scene": 13,
+  "text": "Check tick"
+ },
+ {
+  "t": 36.933,
+  "name": "engine",
+  "scene": 13,
+  "text": "engine whoosh"
+ },
+ {
+  "t": 37.567,
+  "name": "stamp",
+  "scene": 13,
+  "text": "short stamp on NOT LATER"
+ },
+ {
+  "t": 39.3,
+  "name": "clock",
+  "scene": 14,
+  "text": "Clock tick at 2 per second"
+ },
+ {
+  "t": 41.62,
+  "name": "pop",
+  "scene": 14,
+  "text": "transition 3",
+  "quiet": true
+ },
+ {
+  "t": 43.3,
+  "name": "success",
+  "scene": 15,
+  "text": "Positive chime on the left card"
+ },
+ {
+  "t": 43.25,
+  "name": "thud",
+  "scene": 15,
+  "text": "a dull buzz on the right"
+ },
+ {
+  "t": 44.62,
+  "name": "whoosh",
+  "scene": 15,
+  "text": "transition 1",
+  "quiet": true
+ },
+ {
+  "t": 45.3,
+  "name": "engine",
+  "scene": 16,
+  "text": "Whir of a looping motor"
+ },
+ {
+  "t": 48.3,
+  "name": "rustle",
+  "scene": 17,
+  "text": "Page flips"
+ },
+ {
+  "t": 48.933,
+  "name": "impact",
+  "scene": 17,
+  "text": "strike swipe"
+ },
+ {
+  "t": 49.567,
+  "name": "thud",
+  "scene": 17,
+  "text": "soft thud"
+ },
+ {
+  "t": 50.62,
+  "name": "whoosh",
+  "scene": 17,
+  "text": "transition 5",
+  "quiet": true
+ },
+ {
+  "t": 51.3,
+  "name": "pop",
+  "scene": 18,
+  "text": "Three soft pops"
+ },
+ {
+  "t": 51.5,
+  "name": "pop",
+  "scene": 18,
+  "text": "Three soft pops"
+ },
+ {
+  "t": 51.7,
+  "name": "pop",
+  "scene": 18,
+  "text": "Three soft pops"
+ },
+ {
+  "t": 53.2,
+  "name": "bubble_pop",
+  "scene": 18,
+  "text": "low hit on the last bubble"
+ },
+ {
+  "t": 53.62,
+  "name": "swipe",
+  "scene": 18,
+  "text": "transition 2",
+  "quiet": true
+ },
+ {
+  "t": 54.3,
+  "name": "alarm_ping",
+  "scene": 19,
+  "text": "Alarm ping"
+ },
+ {
+  "t": 56.5,
+  "name": "riser",
+  "scene": 19,
+  "text": "riser starts to build under the exit"
+ },
+ {
+  "t": 57.35,
+  "name": "impact",
+  "scene": 20,
+  "text": "Low hit on the strike"
+ },
+ {
+  "t": 58.25,
+  "name": "rewind",
+  "scene": 20,
+  "text": "clock-rewind whoosh on the arrow"
+ },
+ {
+  "t": 59.62,
+  "name": "swipe",
+  "scene": 20,
+  "text": "transition 2",
+  "quiet": true
+ },
+ {
+  "t": 62.5,
+  "name": "riser",
+  "scene": 21,
+  "text": "Rising riser"
+ },
+ {
+  "t": 60.933,
+  "name": "impact",
+  "scene": 21,
+  "text": "impact"
+ },
+ {
+  "t": 62.2,
+  "name": "rustle",
+  "scene": 21,
+  "text": "the sheet lands"
+ },
+ {
+  "t": 62.62,
+  "name": "whoosh",
+  "scene": 21,
+  "text": "transition 5",
+  "quiet": true
+ },
+ {
+  "t": 63.3,
+  "name": "pencil",
+  "scene": 22,
+  "text": "Pencil taps"
+ },
+ {
+  "t": 63.933,
+  "name": "glass_crack",
+  "scene": 22,
+  "text": "glass-bubble sounds"
+ },
+ {
+  "t": 64.567,
+  "name": "whoosh",
+  "scene": 22,
+  "text": "soft whoosh"
+ },
+ {
+  "t": 65.62,
+  "name": "whoosh",
+  "scene": 22,
+  "text": "transition 1",
+  "quiet": true
+ },
+ {
+  "t": 66.3,
+  "name": "tone_fall",
+  "scene": 23,
+  "text": "Two tones that clash"
+ },
+ {
+  "t": 66.5,
+  "name": "tone_fall",
+  "scene": 23,
+  "text": "Two tones that clash"
+ },
+ {
+  "t": 67.25,
+  "name": "buzz",
+  "scene": 23,
+  "text": "short buzz on the not-equal sign"
+ },
+ {
+  "t": 68.62,
+  "name": "swipe",
+  "scene": 23,
+  "text": "transition 6",
+  "quiet": true
+ },
+ {
+  "t": 69.3,
+  "name": "lock_click",
+  "scene": 24,
+  "text": "Typing clicks"
+ },
+ {
+  "t": 69.5,
+  "name": "lock_click",
+  "scene": 24,
+  "text": "Typing clicks"
+ },
+ {
+  "t": 69.7,
+  "name": "lock_click",
+  "scene": 24,
+  "text": "Typing clicks"
+ },
+ {
+  "t": 69.933,
+  "name": "alarm_ping",
+  "scene": 24,
+  "text": "short alert ping"
+ },
+ {
+  "t": 71.5,
+  "name": "riser",
+  "scene": 24,
+  "text": "riser"
+ },
+ {
+  "t": 71.62,
+  "name": "pop",
+  "scene": 24,
+  "text": "transition 3",
+  "quiet": true
+ },
+ {
+  "t": 72.3,
+  "name": "whoosh_thunk",
+  "scene": 25,
+  "text": "Whoosh-thunk of the arrow"
+ },
+ {
+  "t": 73.25,
+  "name": "impact",
+  "scene": 25,
+  "text": "soft impact"
+ },
+ {
+  "t": 77.5,
+  "name": "riser",
+  "scene": 26,
+  "text": "Rising tone"
+ },
+ {
+  "t": 75.933,
+  "name": "scan",
+  "scene": 26,
+  "text": "the needle sweeps"
+ },
+ {
+  "t": 76.567,
+  "name": "alarm_ping",
+  "scene": 26,
+  "text": "alarm hit"
+ },
+ {
+  "t": 78.3,
+  "name": "buzz",
+  "scene": 27,
+  "text": "click for each rejected dot"
+ },
+ {
+  "t": 78.933,
+  "name": "chime",
+  "scene": 27,
+  "text": "chime"
+ },
+ {
+  "t": 79.567,
+  "name": "whoosh",
+  "scene": 27,
+  "text": "one passes"
+ },
+ {
+  "t": 80.62,
+  "name": "swipe",
+  "scene": 27,
+  "text": "transition 2",
+  "quiet": true
+ },
+ {
+  "t": 81.3,
+  "name": "alarm_ping",
+  "scene": 28,
+  "text": "Low warning tone"
+ },
+ {
+  "t": 82.25,
+  "name": "stamp",
+  "scene": 28,
+  "text": "stamp hit on the cross"
+ },
+ {
+  "t": 83.62,
+  "name": "swipe",
+  "scene": 28,
+  "text": "transition 6",
+  "quiet": true
+ },
+ {
+  "t": 84.3,
+  "name": "rustle",
+  "scene": 29,
+  "text": "Paper shuffle"
+ },
+ {
+  "t": 84.933,
+  "name": "scan",
+  "scene": 29,
+  "text": "scanner beep"
+ },
+ {
+  "t": 85.567,
+  "name": "stamp",
+  "scene": 29,
+  "text": "stamp thud"
+ },
+ {
+  "t": 87.3,
+  "name": "thud",
+  "scene": 30,
+  "text": "Heavy door thud"
+ },
+ {
+  "t": 87.933,
+  "name": "lock_click",
+  "scene": 30,
+  "text": "lock click"
+ },
+ {
+  "t": 88.567,
+  "name": "swell",
+  "scene": 30,
+  "text": "a calmer pulse for 'in control'"
+ },
+ {
+  "t": 89.62,
+  "name": "whoosh",
+  "scene": 30,
+  "text": "transition 5",
+  "quiet": true
+ },
+ {
+  "t": 90.3,
+  "name": "crowd",
+  "scene": 31,
+  "text": "Crowd murmur swell"
+ },
+ {
+  "t": 92.62,
+  "name": "swipe",
+  "scene": 31,
+  "text": "transition 2",
+  "quiet": true
+ },
+ {
+  "t": 93.3,
+  "name": "thud",
+  "scene": 32,
+  "text": "Metal creak of the scale"
+ },
+ {
+  "t": 94.25,
+  "name": "thud",
+  "scene": 32,
+  "text": "soft weight thud"
+ },
+ {
+  "t": 95.62,
+  "name": "swipe",
+  "scene": 32,
+  "text": "transition 6",
+  "quiet": true
+ },
+ {
+  "t": 96.3,
+  "name": "ticks_up",
+  "scene": 33,
+  "text": "Three rising ticks"
+ },
+ {
+  "t": 97.25,
+  "name": "chime",
+  "scene": 33,
+  "text": "a soft chime"
+ },
+ {
+  "t": 98.62,
+  "name": "pop",
+  "scene": 33,
+  "text": "transition 3",
+  "quiet": true
+ },
+ {
+  "t": 99.35,
+  "name": "stamp",
+  "scene": 34,
+  "text": "Stamp tick"
+ },
+ {
+  "t": 99.933,
+  "name": "rustle",
+  "scene": 34,
+  "text": "paper slide"
+ },
+ {
+  "t": 100.567,
+  "name": "chime",
+  "scene": 34,
+  "text": "a bright rise that stops sharply on the flash"
+ },
+ {
+  "t": 102.3,
+  "name": "rustle",
+  "scene": 35,
+  "text": "Soft paper sound"
+ },
+ {
+  "t": 103.25,
+  "name": "stamp",
+  "scene": 35,
+  "text": "a heavy stamp thud with a short sting"
+ },
+ {
+  "t": 104.62,
+  "name": "whoosh",
+  "scene": 35,
+  "text": "transition 1",
+  "quiet": true
+ },
+ {
+  "t": 105.3,
+  "name": "footsteps",
+  "scene": 36,
+  "text": "Footsteps on the road"
+ },
+ {
+  "t": 106.25,
+  "name": "tone_fall",
+  "scene": 36,
+  "text": "two soft tones for the paths"
+ },
+ {
+  "t": 106.45,
+  "name": "tone_fall",
+  "scene": 36,
+  "text": "two soft tones for the paths"
+ },
+ {
+  "t": 107.62,
+  "name": "whoosh",
+  "scene": 36,
+  "text": "transition 5",
+  "quiet": true
+ },
+ {
+  "t": 108.3,
+  "name": "swell",
+  "scene": 37,
+  "text": "Low 'thinking' pad note"
+ },
+ {
+  "t": 109.25,
+  "name": "whoosh",
+  "scene": 37,
+  "text": "soft orbit whoosh"
+ },
+ {
+  "t": 111.3,
+  "name": "creak",
+  "scene": 38,
+  "text": "Wood creak of the signs"
+ },
+ {
+  "t": 113.62,
+  "name": "swipe",
+  "scene": 38,
+  "text": "transition 6",
+  "quiet": true
+ },
+ {
+  "t": 114.3,
+  "name": "cash",
+  "scene": 39,
+  "text": "Cash-register ding reversed into a soft chime"
+ },
+ {
+  "t": 115.25,
+  "name": "sparkle",
+  "scene": 39,
+  "text": "sparkle sound"
+ },
+ {
+  "t": 116.62,
+  "name": "tick",
+  "scene": 39,
+  "text": "transition 8",
+  "quiet": true
+ },
+ {
+  "t": 119.5,
+  "name": "riser",
+  "scene": 40,
+  "text": "Rising tone"
+ },
+ {
+  "t": 117.933,
+  "name": "ticks_up",
+  "scene": 40,
+  "text": "the meter fills"
+ },
+ {
+  "t": 118.567,
+  "name": "creak",
+  "scene": 40,
+  "text": "door-open chime"
+ },
+ {
+  "t": 119.62,
+  "name": "swipe",
+  "scene": 40,
+  "text": "transition 2",
+  "quiet": true
+ },
+ {
+  "t": 120.3,
+  "name": "buzz",
+  "scene": 41,
+  "text": "Descending footsteps"
+ },
+ {
+  "t": 121.25,
+  "name": "buzz",
+  "scene": 41,
+  "text": "a low tone sinking in pitch"
+ },
+ {
+  "t": 122.62,
+  "name": "swipe",
+  "scene": 41,
+  "text": "transition 6",
+  "quiet": true
+ },
+ {
+  "t": 123.3,
+  "name": "coin",
+  "scene": 42,
+  "text": "Coin clinks that rise in pitch"
+ },
+ {
+  "t": 123.5,
+  "name": "coin",
+  "scene": 42,
+  "text": "Coin clinks that rise in pitch"
+ },
+ {
+  "t": 123.7,
+  "name": "coin",
+  "scene": 42,
+  "text": "Coin clinks that rise in pitch"
+ },
+ {
+  "t": 124.25,
+  "name": "cash",
+  "scene": 42,
+  "text": "cash-register ding at 20"
+ },
+ {
+  "t": 125.62,
+  "name": "pop",
+  "scene": 42,
+  "text": "transition 3",
+  "quiet": true
+ },
+ {
+  "t": 126.3,
+  "name": "lock_click",
+  "scene": 43,
+  "text": "Two soft clicks for the chips"
+ },
+ {
+  "t": 126.5,
+  "name": "lock_click",
+  "scene": 43,
+  "text": "Two soft clicks for the chips"
+ },
+ {
+  "t": 128.2,
+  "name": "success",
+  "scene": 43,
+  "text": "a sum-chime on the equals sign"
+ },
+ {
+  "t": 128.62,
+  "name": "whoosh",
+  "scene": 43,
+  "text": "transition 1",
+  "quiet": true
+ },
+ {
+  "t": 129.3,
+  "name": "glass_crack",
+  "scene": 44,
+  "text": "Megaphone crackle"
+ },
+ {
+  "t": 129.933,
+  "name": "blip",
+  "scene": 44,
+  "text": "repeating ping"
+ },
+ {
+  "t": 131.2,
+  "name": "pop",
+  "scene": 44,
+  "text": "each arrow lands"
+ },
+ {
+  "t": 131.4,
+  "name": "pop",
+  "scene": 44,
+  "text": "each arrow lands"
+ },
+ {
+  "t": 131.6,
+  "name": "pop",
+  "scene": 44,
+  "text": "each arrow lands"
+ },
+ {
+  "t": 131.62,
+  "name": "swipe",
+  "scene": 44,
+  "text": "transition 2",
+  "quiet": true
+ },
+ {
+  "t": 132.35,
+  "name": "impact",
+  "scene": 45,
+  "text": "Hard impact on the octagon"
+ },
+ {
+  "t": 133.25,
+  "name": "rustle",
+  "scene": 45,
+  "text": "falling-paper whoosh"
+ },
+ {
+  "t": 135.3,
+  "name": "pencil",
+  "scene": 46,
+  "text": "Pen tick for each row"
+ },
+ {
+  "t": 137.2,
+  "name": "thud",
+  "scene": 46,
+  "text": "a final dull buzz on the cross"
+ },
+ {
+  "t": 137.62,
+  "name": "whoosh",
+  "scene": 46,
+  "text": "transition 5",
+  "quiet": true
+ },
+ {
+  "t": 138.3,
+  "name": "pop",
+  "scene": 47,
+  "text": "Soft pin-drop sounds for each country"
+ },
+ {
+  "t": 138.5,
+  "name": "pop",
+  "scene": 47,
+  "text": "Soft pin-drop sounds for each country"
+ },
+ {
+  "t": 138.7,
+  "name": "pop",
+  "scene": 47,
+  "text": "Soft pin-drop sounds for each country"
+ },
+ {
+  "t": 139.25,
+  "name": "ocean",
+  "scene": 47,
+  "text": "a gentle ocean-ambience pad"
+ },
+ {
+  "t": 140.62,
+  "name": "swipe",
+  "scene": 47,
+  "text": "transition 6",
+  "quiet": true
+ },
+ {
+  "t": 141.3,
+  "name": "ticks_up",
+  "scene": 48,
+  "text": "Four rising ticks"
+ },
+ {
+  "t": 143.2,
+  "name": "success",
+  "scene": 48,
+  "text": "a success chime on the check mark"
+ },
+ {
+  "t": 143.62,
+  "name": "pop",
+  "scene": 48,
+  "text": "transition 3",
+  "quiet": true
+ },
+ {
+  "t": 144.3,
+  "name": "tick",
+  "scene": 49,
+  "text": "(default)"
+ },
+ {
+  "t": 147.3,
+  "name": "tick",
+  "scene": 50,
+  "text": "UI card sound"
+ },
+ {
+  "t": 148.25,
+  "name": "tone_fall",
+  "scene": 50,
+  "text": "a gentle hollow tone on the empty slot"
+ },
+ {
+  "t": 149.62,
+  "name": "swipe",
+  "scene": 50,
+  "text": "transition 2",
+  "quiet": true
+ },
+ {
+  "t": 150.3,
+  "name": "lock_click",
+  "scene": 51,
+  "text": "Keyboard clicks"
+ },
+ {
+  "t": 150.5,
+  "name": "lock_click",
+  "scene": 51,
+  "text": "Keyboard clicks"
+ },
+ {
+  "t": 150.7,
+  "name": "lock_click",
+  "scene": 51,
+  "text": "Keyboard clicks"
+ },
+ {
+  "t": 150.933,
+  "name": "lock_click",
+  "scene": 51,
+  "text": "a mouse click"
+ },
+ {
+  "t": 151.567,
+  "name": "success",
+  "scene": 51,
+  "text": "a soft confirmation chime"
+ },
+ {
+  "t": 152.62,
+  "name": "swipe",
+  "scene": 51,
+  "text": "transition 6",
+  "quiet": true
+ },
+ {
+  "t": 153.3,
+  "name": "ticks_up",
+  "scene": 52,
+  "text": "Link-up ticks"
+ },
+ {
+  "t": 154.25,
+  "name": "bubble_pop",
+  "scene": 52,
+  "text": "soft pop for each bubble"
+ },
+ {
+  "t": 154.45,
+  "name": "bubble_pop",
+  "scene": 52,
+  "text": "soft pop for each bubble"
+ },
+ {
+  "t": 154.65,
+  "name": "bubble_pop",
+  "scene": 52,
+  "text": "soft pop for each bubble"
+ },
+ {
+  "t": 155.62,
+  "name": "pop",
+  "scene": 52,
+  "text": "transition 3",
+  "quiet": true
+ },
+ {
+  "t": 156.3,
+  "name": "pop",
+  "scene": 53,
+  "text": "Message pops"
+ },
+ {
+  "t": 156.5,
+  "name": "pop",
+  "scene": 53,
+  "text": "Message pops"
+ },
+ {
+  "t": 156.7,
+  "name": "pop",
+  "scene": 53,
+  "text": "Message pops"
+ },
+ {
+  "t": 157.25,
+  "name": "pop",
+  "scene": 53,
+  "text": "four rising ticks for the pins"
+ },
+ {
+  "t": 157.45,
+  "name": "pop",
+  "scene": 53,
+  "text": "four rising ticks for the pins"
+ },
+ {
+  "t": 157.65,
+  "name": "pop",
+  "scene": 53,
+  "text": "four rising ticks for the pins"
+ },
+ {
+  "t": 157.85,
+  "name": "pop",
+  "scene": 53,
+  "text": "four rising ticks for the pins"
+ },
+ {
+  "t": 158.62,
+  "name": "whoosh",
+  "scene": 53,
+  "text": "transition 1",
+  "quiet": true
+ },
+ {
+  "t": 159.3,
+  "name": "lock_click",
+  "scene": 54,
+  "text": "Dots snapping into place with ticks"
+ },
+ {
+  "t": 159.5,
+  "name": "lock_click",
+  "scene": 54,
+  "text": "Dots snapping into place with ticks"
+ },
+ {
+  "t": 159.7,
+  "name": "lock_click",
+  "scene": 54,
+  "text": "Dots snapping into place with ticks"
+ },
+ {
+  "t": 159.933,
+  "name": "whoosh",
+  "scene": 54,
+  "text": "a soft whoosh"
+ },
+ {
+  "t": 160.567,
+  "name": "chime",
+  "scene": 54,
+  "text": "a chime"
+ },
+ {
+  "t": 161.62,
+  "name": "whoosh",
+  "scene": 54,
+  "text": "transition 5",
+  "quiet": true
+ },
+ {
+  "t": 162.3,
+  "name": "clock",
+  "scene": 55,
+  "text": "Soft ticking clock"
+ },
+ {
+  "t": 164.5,
+  "name": "riser",
+  "scene": 55,
+  "text": "a rising tone"
+ },
+ {
+  "t": 165.3,
+  "name": "swell",
+  "scene": 56,
+  "text": "Soft rising pad"
+ },
+ {
+  "t": 165.933,
+  "name": "swell",
+  "scene": 56,
+  "text": "a gentle arpeggio note"
+ },
+ {
+  "t": 167.2,
+  "name": "pop",
+  "scene": 56,
+  "text": "each building lands"
+ },
+ {
+  "t": 167.4,
+  "name": "pop",
+  "scene": 56,
+  "text": "each building lands"
+ },
+ {
+  "t": 167.6,
+  "name": "pop",
+  "scene": 56,
+  "text": "each building lands"
+ },
+ {
+  "t": 167.62,
+  "name": "swipe",
+  "scene": 56,
+  "text": "transition 6",
+  "quiet": true
+ },
+ {
+  "t": 168.3,
+  "name": "tone_fall",
+  "scene": 57,
+  "text": "Two soft tones"
+ },
+ {
+  "t": 168.5,
+  "name": "tone_fall",
+  "scene": 57,
+  "text": "Two soft tones"
+ },
+ {
+  "t": 169.25,
+  "name": "chime",
+  "scene": 57,
+  "text": "a light chime"
+ },
+ {
+  "t": 170.62,
+  "name": "pop",
+  "scene": 57,
+  "text": "transition 3",
+  "quiet": true
+ },
+ {
+  "t": 171.3,
+  "name": "ticks_up",
+  "scene": 58,
+  "text": "Climbing ticks rising in pitch"
+ },
+ {
+  "t": 173.2,
+  "name": "chime",
+  "scene": 58,
+  "text": "a bright chime on the top rung"
+ },
+ {
+  "t": 173.62,
+  "name": "whoosh",
+  "scene": 58,
+  "text": "transition 1",
+  "quiet": true
+ },
+ {
+  "t": 174.3,
+  "name": "engine",
+  "scene": 59,
+  "text": "Soft lab hum"
+ },
+ {
+  "t": 174.933,
+  "name": "glass_crack",
+  "scene": 59,
+  "text": "glass click"
+ },
+ {
+  "t": 175.567,
+  "name": "sparkle",
+  "scene": 59,
+  "text": "gentle sparkle sounds"
+ },
+ {
+  "t": 177.3,
+  "name": "ticks_up",
+  "scene": 60,
+  "text": "Rising bar ticks"
+ },
+ {
+  "t": 179.2,
+  "name": "success",
+  "scene": 60,
+  "text": "a bright success chime on the #1 badge"
+ },
+ {
+  "t": 179.62,
+  "name": "pop",
+  "scene": 60,
+  "text": "transition 3",
+  "quiet": true
+ },
+ {
+  "t": 180.3,
+  "name": "lock_click",
+  "scene": 61,
+  "text": "Soft click on the rung"
+ },
+ {
+  "t": 181.25,
+  "name": "swell",
+  "scene": 61,
+  "text": "a gentle swell"
+ },
+ {
+  "t": 182.62,
+  "name": "whoosh",
+  "scene": 61,
+  "text": "transition 1",
+  "quiet": true
+ },
+ {
+  "t": 183.3,
+  "name": "rustle",
+  "scene": 62,
+  "text": "Parchment unroll"
+ },
+ {
+  "t": 184.25,
+  "name": "stamp",
+  "scene": 62,
+  "text": "soft stamp thud"
+ },
+ {
+  "t": 185.62,
+  "name": "swipe",
+  "scene": 62,
+  "text": "transition 6",
+  "quiet": true
+ },
+ {
+  "t": 186.3,
+  "name": "coin",
+  "scene": 63,
+  "text": "Tool clinks"
+ },
+ {
+  "t": 186.5,
+  "name": "coin",
+  "scene": 63,
+  "text": "Tool clinks"
+ },
+ {
+  "t": 186.7,
+  "name": "coin",
+  "scene": 63,
+  "text": "Tool clinks"
+ },
+ {
+  "t": 186.933,
+  "name": "creak",
+  "scene": 63,
+  "text": "lid creak"
+ },
+ {
+  "t": 187.567,
+  "name": "whoosh",
+  "scene": 63,
+  "text": "soft whoosh for each tool"
+ },
+ {
+  "t": 188.62,
+  "name": "pop",
+  "scene": 63,
+  "text": "transition 3",
+  "quiet": true
+ },
+ {
+  "t": 189.3,
+  "name": "lock_click",
+  "scene": 64,
+  "text": "Three soft clicks"
+ },
+ {
+  "t": 189.5,
+  "name": "lock_click",
+  "scene": 64,
+  "text": "Three soft clicks"
+ },
+ {
+  "t": 189.7,
+  "name": "lock_click",
+  "scene": 64,
+  "text": "Three soft clicks"
+ },
+ {
+  "t": 190.6,
+  "name": "success",
+  "scene": 64,
+  "text": "a success chime"
+ },
+ {
+  "t": 190.567,
+  "name": "tick",
+  "scene": 64,
+  "text": "the tick draws"
+ },
+ {
+  "t": 192.3,
+  "name": "buzz",
+  "scene": 65,
+  "text": "Gentle falling tone"
+ },
+ {
+  "t": 194.2,
+  "name": "success",
+  "scene": 65,
+  "text": "soft relief chime on the check"
+ },
+ {
+  "t": 194.62,
+  "name": "whoosh",
+  "scene": 65,
+  "text": "transition 1",
+  "quiet": true
+ },
+ {
+  "t": 195.3,
+  "name": "whoosh",
+  "scene": 66,
+  "text": "Soft whoosh"
+ },
+ {
+  "t": 197.2,
+  "name": "chime",
+  "scene": 66,
+  "text": "a calm chime on the check"
+ },
+ {
+  "t": 197.62,
+  "name": "swipe",
+  "scene": 66,
+  "text": "transition 6",
+  "quiet": true
+ },
+ {
+  "t": 198.3,
+  "name": "lock_click",
+  "scene": 67,
+  "text": "Wallet clasp click"
+ },
+ {
+  "t": 198.933,
+  "name": "chime",
+  "scene": 67,
+  "text": "shield chime"
+ },
+ {
+  "t": 199.567,
+  "name": "coin",
+  "scene": 67,
+  "text": "coin bounce"
+ },
+ {
+  "t": 200.62,
+  "name": "pop",
+  "scene": 67,
+  "text": "transition 3",
+  "quiet": true
+ },
+ {
+  "t": 201.3,
+  "name": "rustle",
+  "scene": 68,
+  "text": "Paper pin"
+ },
+ {
+  "t": 201.933,
+  "name": "chime",
+  "scene": 68,
+  "text": "a soft chime for the 1"
+ },
+ {
+  "t": 202.567,
+  "name": "whoosh",
+  "scene": 68,
+  "text": "a distant whoosh for the globe"
+ },
+ {
+  "t": 204.3,
+  "name": "ticks_up",
+  "scene": 69,
+  "text": "Nine rising ticks"
+ },
+ {
+  "t": 206.2,
+  "name": "chime",
+  "scene": 69,
+  "text": "a warm chime on the banner"
+ },
+ {
+  "t": 206.62,
+  "name": "whoosh",
+  "scene": 69,
+  "text": "transition 1",
+  "quiet": true
+ },
+ {
+  "t": 207.3,
+  "name": "ticks_up",
+  "scene": 70,
+  "text": "Rising bar ticks"
+ },
+ {
+  "t": 208.6,
+  "name": "chime",
+  "scene": 70,
+  "text": "bright chime on TOP 3"
+ },
+ {
+  "t": 208.567,
+  "name": "sparkle",
+  "scene": 70,
+  "text": "soft confetti sparkle"
+ },
+ {
+  "t": 209.62,
+  "name": "pop",
+  "scene": 70,
+  "text": "transition 3",
+  "quiet": true
+ },
+ {
+  "t": 210.3,
+  "name": "tick",
+  "scene": 71,
+  "text": "Soft ticks per icon"
+ },
+ {
+  "t": 210.5,
+  "name": "tick",
+  "scene": 71,
+  "text": "Soft ticks per icon"
+ },
+ {
+  "t": 210.7,
+  "name": "tick",
+  "scene": 71,
+  "text": "Soft ticks per icon"
+ },
+ {
+  "t": 210.933,
+  "name": "scan",
+  "scene": 71,
+  "text": "scanning whoosh"
+ },
+ {
+  "t": 211.567,
+  "name": "lock_click",
+  "scene": 71,
+  "text": "a lock-on click"
+ },
+ {
+  "t": 212.62,
+  "name": "swipe",
+  "scene": 71,
+  "text": "transition 6",
+  "quiet": true
+ },
+ {
+  "t": 213.3,
+  "name": "pencil",
+  "scene": 72,
+  "text": "Pencil draw"
+ },
+ {
+  "t": 214.25,
+  "name": "pop",
+  "scene": 72,
+  "text": "five soft pin drops"
+ },
+ {
+  "t": 214.45,
+  "name": "pop",
+  "scene": 72,
+  "text": "five soft pin drops"
+ },
+ {
+  "t": 214.65,
+  "name": "pop",
+  "scene": 72,
+  "text": "five soft pin drops"
+ },
+ {
+  "t": 214.85,
+  "name": "pop",
+  "scene": 72,
+  "text": "five soft pin drops"
+ },
+ {
+  "t": 215.05,
+  "name": "pop",
+  "scene": 72,
+  "text": "five soft pin drops"
+ },
+ {
+  "t": 215.62,
+  "name": "whoosh",
+  "scene": 72,
+  "text": "transition 1",
+  "quiet": true
+ },
+ {
+  "t": 216.3,
+  "name": "drone_hit",
+  "scene": 73,
+  "text": "Low drone"
+ },
+ {
+  "t": 217.25,
+  "name": "thud",
+  "scene": 73,
+  "text": "hollow knock for each empty briefcase"
+ },
+ {
+  "t": 217.45,
+  "name": "thud",
+  "scene": 73,
+  "text": "hollow knock for each empty briefcase"
+ },
+ {
+  "t": 217.65,
+  "name": "thud",
+  "scene": 73,
+  "text": "hollow knock for each empty briefcase"
+ },
+ {
+  "t": 219.3,
+  "name": "buzz",
+  "scene": 74,
+  "text": "Descending tone"
+ },
+ {
+  "t": 219.933,
+  "name": "pop",
+  "scene": 74,
+  "text": "the bars drop"
+ },
+ {
+  "t": 220.567,
+  "name": "thud",
+  "scene": 74,
+  "text": "a dull thud on the arrow"
+ },
+ {
+  "t": 221.62,
+  "name": "swipe",
+  "scene": 74,
+  "text": "transition 2",
+  "quiet": true
+ },
+ {
+  "t": 222.3,
+  "name": "lock_click",
+  "scene": 75,
+  "text": "Two clicks that lock together"
+ },
+ {
+  "t": 222.5,
+  "name": "lock_click",
+  "scene": 75,
+  "text": "Two clicks that lock together"
+ },
+ {
+  "t": 224.2,
+  "name": "chime",
+  "scene": 75,
+  "text": "a bright chime on the join"
+ },
+ {
+  "t": 225.3,
+  "name": "tick",
+  "scene": 76,
+  "text": "Soft tick for each day"
+ },
+ {
+  "t": 225.5,
+  "name": "tick",
+  "scene": 76,
+  "text": "Soft tick for each day"
+ },
+ {
+  "t": 225.7,
+  "name": "tick",
+  "scene": 76,
+  "text": "Soft tick for each day"
+ },
+ {
+  "t": 226.25,
+  "name": "swell",
+  "scene": 76,
+  "text": "warm swell on the lower third"
+ },
+ {
+  "t": 227.62,
+  "name": "tick",
+  "scene": 76,
+  "text": "transition 8",
+  "quiet": true
+ },
+ {
+  "t": 228.3,
+  "name": "bubble_pop",
+  "scene": 77,
+  "text": "Bubble pop"
+ },
+ {
+  "t": 228.933,
+  "name": "pop",
+  "scene": 77,
+  "text": "a bounce on the arrow"
+ },
+ {
+  "t": 229.567,
+  "name": "lock_click",
+  "scene": 77,
+  "text": "a tap click"
+ },
+ {
+  "t": 230.62,
+  "name": "whoosh",
+  "scene": 77,
+  "text": "transition 5",
+  "quiet": true
+ },
+ {
+  "t": 231.3,
+  "name": "creak",
+  "scene": 78,
+  "text": "Door creak"
+ },
+ {
+  "t": 231.933,
+  "name": "swell",
+  "scene": 78,
+  "text": "warm light swell"
+ },
+ {
+  "t": 233.2,
+  "name": "success",
+  "scene": 78,
+  "text": "a success chime"
+ },
+ {
+  "t": 233.62,
+  "name": "whoosh",
+  "scene": 78,
+  "text": "transition 1",
+  "quiet": true
+ },
+ {
+  "t": 234.3,
+  "name": "thud",
+  "scene": 79,
+  "text": "Dull thud for the cross"
+ },
+ {
+  "t": 234.933,
+  "name": "crackle",
+  "scene": 79,
+  "text": "crumple"
+ },
+ {
+  "t": 235.567,
+  "name": "pop",
+  "scene": 79,
+  "text": "drop into the can"
+ },
+ {
+  "t": 236.62,
+  "name": "swipe",
+  "scene": 79,
+  "text": "transition 6",
+  "quiet": true
+ },
+ {
+  "t": 237.3,
+  "name": "ticks_up",
+  "scene": 80,
+  "text": "Three rising ticks"
+ },
+ {
+  "t": 239.2,
+  "name": "success",
+  "scene": 80,
+  "text": "a confident chime on the counter"
+ },
+ {
+  "t": 239.62,
+  "name": "swipe",
+  "scene": 80,
+  "text": "transition 2",
+  "quiet": true
+ },
+ {
+  "t": 240.3,
+  "name": "keyboard",
+  "scene": 81,
+  "text": "Keyboard ticks"
+ },
+ {
+  "t": 240.933,
+  "name": "pop",
+  "scene": 81,
+  "text": "soft pop for each avatar"
+ },
+ {
+  "t": 241.133,
+  "name": "pop",
+  "scene": 81,
+  "text": "soft pop for each avatar"
+ },
+ {
+  "t": 241.333,
+  "name": "pop",
+  "scene": 81,
+  "text": "soft pop for each avatar"
+ },
+ {
+  "t": 242.2,
+  "name": "chime",
+  "scene": 81,
+  "text": "warm chime on the link"
+ },
+ {
+  "t": 242.62,
+  "name": "whoosh",
+  "scene": 81,
+  "text": "transition 1",
+  "quiet": true
+ },
+ {
+  "t": 243.3,
+  "name": "rustle",
+  "scene": 82,
+  "text": "Paper whoosh"
+ },
+ {
+  "t": 243.933,
+  "name": "stamp",
+  "scene": 82,
+  "text": "stamp thud"
+ },
+ {
+  "t": 244.567,
+  "name": "success",
+  "scene": 82,
+  "text": "a soft reassuring chime"
+ },
+ {
+  "t": 245.62,
+  "name": "swipe",
+  "scene": 82,
+  "text": "transition 6",
+  "quiet": true
+ },
+ {
+  "t": 246.35,
+  "name": "impact",
+  "scene": 83,
+  "text": "Heavy vault clunk"
+ },
+ {
+  "t": 248.5,
+  "name": "riser",
+  "scene": 83,
+  "text": "a rising tension tone"
+ },
+ {
+  "t": 248.62,
+  "name": "pop",
+  "scene": 83,
+  "text": "transition 3",
+  "quiet": true
+ },
+ {
+  "t": 249.3,
+  "name": "cash",
+  "scene": 84,
+  "text": "Cash-register tick run"
+ },
+ {
+  "t": 251.2,
+  "name": "pop",
+  "scene": 84,
+  "text": "a hit on each landing"
+ },
+ {
+  "t": 251.4,
+  "name": "pop",
+  "scene": 84,
+  "text": "a hit on each landing"
+ },
+ {
+  "t": 251.6,
+  "name": "pop",
+  "scene": 84,
+  "text": "a hit on each landing"
+ },
+ {
+  "t": 252.3,
+  "name": "coin",
+  "scene": 85,
+  "text": "Coin drop"
+ },
+ {
+  "t": 253.25,
+  "name": "blip",
+  "scene": 85,
+  "text": "soft question-mark blip"
+ },
+ {
+  "t": 255.3,
+  "name": "rustle",
+  "scene": 86,
+  "text": "Paper tear"
+ },
+ {
+  "t": 255.933,
+  "name": "tick",
+  "scene": 86,
+  "text": "three ticks"
+ },
+ {
+  "t": 256.133,
+  "name": "tick",
+  "scene": 86,
+  "text": "three ticks"
+ },
+ {
+  "t": 256.333,
+  "name": "tick",
+  "scene": 86,
+  "text": "three ticks"
+ },
+ {
+  "t": 256.567,
+  "name": "chime",
+  "scene": 86,
+  "text": "a calm chime"
+ },
+ {
+  "t": 257.62,
+  "name": "tick",
+  "scene": 86,
+  "text": "transition 8",
+  "quiet": true
+ },
+ {
+  "t": 258.3,
+  "name": "thud",
+  "scene": 87,
+  "text": "Wooden knock"
+ },
+ {
+  "t": 259.25,
+  "name": "ticks_up",
+  "scene": 87,
+  "text": "rising tick sounds on the bars"
+ },
+ {
+  "t": 260.62,
+  "name": "whoosh",
+  "scene": 87,
+  "text": "transition 5",
+  "quiet": true
+ },
+ {
+  "t": 261.3,
+  "name": "pop",
+  "scene": 88,
+  "text": "Pin drop"
+ },
+ {
+  "t": 261.933,
+  "name": "thud",
+  "scene": 88,
+  "text": "three rising bar thuds"
+ },
+ {
+  "t": 262.133,
+  "name": "thud",
+  "scene": 88,
+  "text": "three rising bar thuds"
+ },
+ {
+  "t": 262.333,
+  "name": "thud",
+  "scene": 88,
+  "text": "three rising bar thuds"
+ },
+ {
+  "t": 262.567,
+  "name": "alarm_ping",
+  "scene": 88,
+  "text": "a low alarm swell"
+ },
+ {
+  "t": 263.62,
+  "name": "whoosh",
+  "scene": 88,
+  "text": "transition 1",
+  "quiet": true
+ },
+ {
+  "t": 264.3,
+  "name": "whoosh",
+  "scene": 89,
+  "text": "Card slide"
+ },
+ {
+  "t": 264.933,
+  "name": "stamp",
+  "scene": 89,
+  "text": "stamp thud"
+ },
+ {
+  "t": 265.567,
+  "name": "buzz",
+  "scene": 89,
+  "text": "a soft miss tone"
+ },
+ {
+  "t": 266.62,
+  "name": "swipe",
+  "scene": 89,
+  "text": "transition 2",
+  "quiet": true
+ },
+ {
+  "t": 267.3,
+  "name": "rustle",
+  "scene": 90,
+  "text": "Tag rustle"
+ },
+ {
+  "t": 269.5,
+  "name": "riser",
+  "scene": 90,
+  "text": "rising whoosh"
+ },
+ {
+  "t": 268.567,
+  "name": "thud",
+  "scene": 90,
+  "text": "a thud on the larger tag"
+ },
+ {
+  "t": 269.62,
+  "name": "swipe",
+  "scene": 90,
+  "text": "transition 6",
+  "quiet": true
+ },
+ {
+  "t": 270.3,
+  "name": "chime",
+  "scene": 91,
+  "text": "a clean chime for each pass"
+ },
+ {
+  "t": 272.62,
+  "name": "whoosh",
+  "scene": 91,
+  "text": "transition 1",
+  "quiet": true
+ },
+ {
+  "t": 273.3,
+  "name": "coin",
+  "scene": 92,
+  "text": "Coin clinks rising in pitch"
+ },
+ {
+  "t": 273.5,
+  "name": "coin",
+  "scene": 92,
+  "text": "Coin clinks rising in pitch"
+ },
+ {
+  "t": 273.7,
+  "name": "coin",
+  "scene": 92,
+  "text": "Coin clinks rising in pitch"
+ },
+ {
+  "t": 274.25,
+  "name": "lock_click",
+  "scene": 92,
+  "text": "a lock click"
+ },
+ {
+  "t": 275.62,
+  "name": "pop",
+  "scene": 92,
+  "text": "transition 3",
+  "quiet": true
+ },
+ {
+  "t": 276.3,
+  "name": "pencil",
+  "scene": 93,
+  "text": "Pencil scratch"
+ },
+ {
+  "t": 276.933,
+  "name": "thud",
+  "scene": 93,
+  "text": "lock thud"
+ },
+ {
+  "t": 277.567,
+  "name": "lock_click",
+  "scene": 93,
+  "text": "an unlock chime"
+ },
+ {
+  "t": 279.3,
+  "name": "rustle",
+  "scene": 94,
+  "text": "Paper shuffle"
+ },
+ {
+  "t": 279.933,
+  "name": "stamp",
+  "scene": 94,
+  "text": "stamp thud"
+ },
+ {
+  "t": 280.567,
+  "name": "scan",
+  "scene": 94,
+  "text": "scanning blip"
+ },
+ {
+  "t": 281.62,
+  "name": "swipe",
+  "scene": 94,
+  "text": "transition 2",
+  "quiet": true
+ },
+ {
+  "t": 282.3,
+  "name": "alarm_ping",
+  "scene": 95,
+  "text": "Warning blip"
+ },
+ {
+  "t": 282.933,
+  "name": "thud",
+  "scene": 95,
+  "text": "shield clang"
+ },
+ {
+  "t": 283.567,
+  "name": "glass_crack",
+  "scene": 95,
+  "text": "glass crack"
+ },
+ {
+  "t": 285.3,
+  "name": "engine",
+  "scene": 96,
+  "text": "Engine hum"
+ },
+ {
+  "t": 285.933,
+  "name": "squeal",
+  "scene": 96,
+  "text": "a brake squeal"
+ },
+ {
+  "t": 286.567,
+  "name": "thud",
+  "scene": 96,
+  "text": "a heavy thud on the barrier"
+ },
+ {
+  "t": 287.62,
+  "name": "tick",
+  "scene": 96,
+  "text": "transition 8",
+  "quiet": true
+ },
+ {
+  "t": 288.3,
+  "name": "footsteps",
+  "scene": 97,
+  "text": "Footsteps"
+ },
+ {
+  "t": 288.933,
+  "name": "tick",
+  "scene": 97,
+  "text": "four ticks"
+ },
+ {
+  "t": 289.133,
+  "name": "tick",
+  "scene": 97,
+  "text": "four ticks"
+ },
+ {
+  "t": 289.333,
+  "name": "tick",
+  "scene": 97,
+  "text": "four ticks"
+ },
+ {
+  "t": 289.533,
+  "name": "tick",
+  "scene": 97,
+  "text": "four ticks"
+ },
+ {
+  "t": 289.567,
+  "name": "swell",
+  "scene": 97,
+  "text": "a hopeful swell at the flag"
+ },
+ {
+  "t": 290.62,
+  "name": "whoosh",
+  "scene": 97,
+  "text": "transition 5",
+  "quiet": true
+ },
+ {
+  "t": 291.3,
+  "name": "rewind",
+  "scene": 98,
+  "text": "Soft record rewind whoosh"
+ },
+ {
+  "t": 292.25,
+  "name": "swell",
+  "scene": 98,
+  "text": "a calm tone shift"
+ },
+ {
+  "t": 293.62,
+  "name": "whoosh",
+  "scene": 98,
+  "text": "transition 1",
+  "quiet": true
+ },
+ {
+  "t": 294.3,
+  "name": "pencil",
+  "scene": 99,
+  "text": "Soft writing ticks"
+ },
+ {
+  "t": 294.933,
+  "name": "chime",
+  "scene": 99,
+  "text": "a tick chime"
+ },
+ {
+  "t": 295.567,
+  "name": "thud",
+  "scene": 99,
+  "text": "a low thud for the crosses"
+ },
+ {
+  "t": 296.62,
+  "name": "pop",
+  "scene": 99,
+  "text": "transition 3",
+  "quiet": true
+ },
+ {
+  "t": 297.3,
+  "name": "ticks_up",
+  "scene": 100,
+  "text": "Rising step ticks"
+ },
+ {
+  "t": 298.25,
+  "name": "chime",
+  "scene": 100,
+  "text": "a bright chime at the top"
+ },
+ {
+  "t": 299.62,
+  "name": "swipe",
+  "scene": 100,
+  "text": "transition 2",
+  "quiet": true
+ },
+ {
+  "t": 300.3,
+  "name": "rustle",
+  "scene": 101,
+  "text": "Envelope rustle"
+ },
+ {
+  "t": 300.933,
+  "name": "stamp",
+  "scene": 101,
+  "text": "seal press"
+ },
+ {
+  "t": 302.2,
+  "name": "success",
+  "scene": 101,
+  "text": "a warm success chime"
+ },
+ {
+  "t": 302.62,
+  "name": "whoosh",
+  "scene": 101,
+  "text": "transition 1",
+  "quiet": true
+ },
+ {
+  "t": 303.3,
+  "name": "ticks_up",
+  "scene": 102,
+  "text": "Rising tick run"
+ },
+ {
+  "t": 304.6,
+  "name": "chime",
+  "scene": 102,
+  "text": "a bright chime on 95"
+ },
+ {
+  "t": 304.567,
+  "name": "tick",
+  "scene": 102,
+  "text": "a soft tap on the pill"
+ },
+ {
+  "t": 305.62,
+  "name": "swipe",
+  "scene": 102,
+  "text": "transition 6",
+  "quiet": true
+ },
+ {
+  "t": 306.3,
+  "name": "pop",
+  "scene": 103,
+  "text": "Pop"
+ },
+ {
+  "t": 306.933,
+  "name": "lock_click",
+  "scene": 103,
+  "text": "a tap click"
+ },
+ {
+  "t": 307.567,
+  "name": "sparkle",
+  "scene": 103,
+  "text": "a soft heart sparkle"
+ },
+ {
+  "t": 308.62,
+  "name": "pop",
+  "scene": 103,
+  "text": "transition 3",
+  "quiet": true
+ },
+ {
+  "t": 309.3,
+  "name": "tick",
+  "scene": 104,
+  "text": "Quick key tick for each card"
+ },
+ {
+  "t": 309.5,
+  "name": "tick",
+  "scene": 104,
+  "text": "Quick key tick for each card"
+ },
+ {
+  "t": 309.7,
+  "name": "tick",
+  "scene": 104,
+  "text": "Quick key tick for each card"
+ },
+ {
+  "t": 309.933,
+  "name": "lock_click",
+  "scene": 104,
+  "text": "a lock click"
+ },
+ {
+  "t": 310.567,
+  "name": "chime",
+  "scene": 104,
+  "text": "a warm chime"
+ },
+ {
+  "t": 312.3,
+  "name": "keyboard",
+  "scene": 105,
+  "text": "Keyboard ticks"
+ },
+ {
+  "t": 312.933,
+  "name": "lock_click",
+  "scene": 105,
+  "text": "a tap click"
+ },
+ {
+  "t": 313.567,
+  "name": "pop",
+  "scene": 105,
+  "text": "a pop"
+ },
+ {
+  "t": 315.3,
+  "name": "heartbeat",
+  "scene": 106,
+  "text": "Soft heartbeat"
+ },
+ {
+  "t": 316.25,
+  "name": "swell",
+  "scene": 106,
+  "text": "warm pad swell"
+ },
+ {
+  "t": 317.62,
+  "name": "tick",
+  "scene": 106,
+  "text": "transition 8",
+  "quiet": true
+ },
+ {
+  "t": 318.3,
+  "name": "lock_click",
+  "scene": 107,
+  "text": "Tap click"
+ },
+ {
+  "t": 318.933,
+  "name": "bell_ding",
+  "scene": 107,
+  "text": "a bell ding"
+ },
+ {
+  "t": 319.567,
+  "name": "swell",
+  "scene": 107,
+  "text": "a soft swell"
+ },
+ {
+  "t": 320.62,
+  "name": "whoosh",
+  "scene": 107,
+  "text": "transition 5",
+  "quiet": true
+ },
+ {
+  "t": 321.3,
+  "name": "whoosh",
+  "scene": 108,
+  "text": "Gentle whoosh"
+ },
+ {
+  "t": 321.933,
+  "name": "chime",
+  "scene": 108,
+  "text": "a hopeful chime"
+ },
+ {
+  "t": 322.567,
+  "name": "sparkle",
+  "scene": 108,
+  "text": "a sparkle"
+ },
+ {
+  "t": 323.62,
+  "name": "whoosh",
+  "scene": 108,
+  "text": "transition 1",
+  "quiet": true
+ },
+ {
+  "t": 324.3,
+  "name": "sparkle",
+  "scene": 109,
+  "text": "Light shimmer on each card reveal"
+ },
+ {
+  "t": 327.3,
+  "name": "sparkle",
+  "scene": 110,
+  "text": "Light shimmer on each card reveal"
+ },
+ {
+  "t": 330.3,
+  "name": "tick",
+  "scene": 111,
+  "text": "(default)"
+ },
+ {
+  "t": 333.3,
+  "name": "tick",
+  "scene": 112,
+  "text": "(default)"
+ },
+ {
+  "t": 336.3,
+  "name": "tick",
+  "scene": 113,
+  "text": "(default)"
+ },
+ {
+  "t": 339.3,
+  "name": "tick",
+  "scene": 114,
+  "text": "(default)"
+ }
+]

@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:"Space Grotesk";src:url("fonts/SpaceGrotesk-Variable.ttf");font-weight:300 700}
+@font-face{font-family:"Inter";src:url("fonts/Inter-Variable.ttf");font-weight:100 900}
+:root{--ink:#0B1020;--panel:#131A33;--line:#26304F;--text:#F4F6FB;--muted:#9AA4C2;--alarm:#FF3B4E;--amber:#FFB020;--safe:#2EE6A6}
+*{margin:0;box-sizing:border-box}
+body{width:1920px;height:1080px;background:var(--ink);position:relative;overflow:hidden;font-family:Inter,sans-serif;color:var(--text)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:120px 120px;opacity:.28;
+ -webkit-mask-image:radial-gradient(ellipse at 70% 50%,#000 10%,transparent 75%)}
+.glow{position:absolute;right:-200px;top:60px;width:1000px;height:1000px;border-radius:50%;background:radial-gradient(circle,rgba(255,59,78,.28),transparent 65%)}
+.stripe{position:absolute;left:80px;top:80px;width:240px;height:12px;background:repeating-linear-gradient(135deg,var(--alarm) 0 24px,var(--ink) 24px 48px)}
+.kicker{position:absolute;left:80px;top:118px;font:600 34px "Space Grotesk";letter-spacing:.22em;color:var(--amber);text-transform:uppercase}
+h1{position:absolute;left:80px;top:225px;width:1200px;white-space:nowrap;font:700 150px/1.0 "Space Grotesk";letter-spacing:-.025em}
+h1 span{color:var(--alarm)}
+.sub{position:absolute;left:80px;top:770px;width:1100px;font:500 44px/1.3 Inter;color:var(--muted)}
+.sub b{color:var(--text);font-weight:600}
+.icon{position:absolute;right:140px;top:200px}
+.tag{position:absolute;left:80px;bottom:80px;display:flex;align-items:center;gap:20px;font:600 36px "Space Grotesk";letter-spacing:.04em}
+.dot{width:20px;height:20px;border-radius:50%;background:var(--amber)}
+.rule{position:absolute;left:80px;right:80px;bottom:176px;height:2px;background:var(--line)}
+.time{position:absolute;right:80px;bottom:80px;font:500 30px Inter;color:var(--muted);letter-spacing:.08em}
+</style></head><body>
+<div class="grid"></div><div class="glow"></div>
+<div class="stripe"></div><div class="kicker">Student warning</div>
+<h1>Going to <br>Germany?<br><span>Read this first.</span></h1>
+<div class="sub">What students are <b>genuinely facing</b>, and how to avoid the mistakes.</div>
+<svg class="icon" width="560" height="560" viewBox="0 0 560 560" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <circle cx="280" cy="280" r="250" stroke="#26304F" stroke-width="6"/>
+ <circle cx="280" cy="280" r="190" stroke="#26304F" stroke-width="6" stroke-dasharray="4 22"/>
+ <path d="M280 120 L430 390 H130 Z" stroke="#FF3B4E" stroke-width="14" fill="rgba(255,59,78,.12)"/>
+ <path d="M280 220 V318" stroke="#F4F6FB" stroke-width="14"/>
+ <circle cx="280" cy="354" r="9" fill="#F4F6FB"/>
+</svg>
+<div class="rule"></div>
+<div class="tag"><div class="dot"></div>Vinoth</div>
+<div class="time">STUDY IN GERMANY · 2026</div>
+</body></html>
